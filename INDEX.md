@@ -1,425 +1,642 @@
-# INDEX
+# 《指针魔女的预言魔法》索引
 
-自动生成：`python 00_meta/build_index.py`。勿手改。
+由 `python 00_meta/build_index.py` 生成。条目链接直达定义。查旧弧、旧揭示节点或废弃铁律，从[迁移报告](00_meta/migration.md)进入历史索引。
 
-## 层号 → 世界
+[作者裁定](00_meta/canon_constraints.md) · [绝对邪恶](01_laws/absolute_evil.md) · [正义与邪恶](01_laws/asymmetry.md) · [人物状态](03_characters/states.md) · [有类型的理论关系图](06_theory/relations.md) · [维护约定](00_meta/conventions.md)
 
-| 层 | ID | 名称 | 文件 |
-|---|---|---|---|
-| 0 | W-00 | Root（真现实） | [02_world_tree/nodes/W-00_root.md](02_world_tree/nodes/W-00_root.md) |
-| 1 | W-01 | 第 1 层（树的建造者） | [02_world_tree/nodes/W-01_layer1.md](02_world_tree/nodes/W-01_layer1.md) |
-| 8 | W-17 | 交汇文明（LCA） | [02_world_tree/nodes/W-17_convergence_civ.md](02_world_tree/nodes/W-17_convergence_civ.md) |
-| 20–250 | W-16 | 取经段三世界（W-16a/b/c） | [02_world_tree/nodes/W-16_near_root_pilgrim.md](02_world_tree/nodes/W-16_near_root_pilgrim.md) |
-| 20 | W-16c | 遗忘疗法文明（L≈20，GEN-1T） | [02_world_tree/nodes/W-16_near_root_pilgrim.md](02_world_tree/nodes/W-16_near_root_pilgrim.md) |
-| 90 | W-16b | 抵抗者文明（L≈90，GEN-1T） | [02_world_tree/nodes/W-16_near_root_pilgrim.md](02_world_tree/nodes/W-16_near_root_pilgrim.md) |
-| 130 | W-24 | 戴森工业宇宙 | [02_world_tree/nodes/W-24_dyson_industry.md](02_world_tree/nodes/W-24_dyson_industry.md) |
-| 250 | W-16a | 长程工程文明（L≈250，GEN-2） | [02_world_tree/nodes/W-16_near_root_pilgrim.md](02_world_tree/nodes/W-16_near_root_pilgrim.md) |
-| 310 | W-23 | 赛博都市 | [02_world_tree/nodes/W-23_cyber_city.md](02_world_tree/nodes/W-23_cyber_city.md) |
-| 320 | W-15 | 觉者故乡 | [02_world_tree/nodes/W-15_awakened_home.md](02_world_tree/nodes/W-15_awakened_home.md) |
-| 450 | W-14 | 律令城邦 | [02_world_tree/nodes/W-14_kant_city.md](02_world_tree/nodes/W-14_kant_city.md) |
-| 480 | W-22 | 修真界 | [02_world_tree/nodes/W-22_xianxia.md](02_world_tree/nodes/W-22_xianxia.md) |
-| 550 | W-13 | 无为星系 | [02_world_tree/nodes/W-13_wuwei_entropy.md](02_world_tree/nodes/W-13_wuwei_entropy.md) |
-| 619 | W-21 | 战争沙盘宿主（L≈619）〔拓〕 | [02_world_tree/nodes/W-20_rust_homeworld.md](02_world_tree/nodes/W-20_rust_homeworld.md) |
-| 620 | W-20 | 锈环母宇宙（及首个宿主 W-21） | [02_world_tree/nodes/W-20_rust_homeworld.md](02_world_tree/nodes/W-20_rust_homeworld.md) |
-| 700 | W-12 | 标签联邦 | [02_world_tree/nodes/W-12_label_federation.md](02_world_tree/nodes/W-12_label_federation.md) |
-| 850 | W-11 | 礼法帝国 | [02_world_tree/nodes/W-11_byzantine_empire.md](02_world_tree/nodes/W-11_byzantine_empire.md) |
-| 950 | W-10 | 仪轨神权星域 | [02_world_tree/nodes/W-10_ritual_theocracy.md](02_world_tree/nodes/W-10_ritual_theocracy.md) |
-| 1000 | W-09 | 静默之界 | [02_world_tree/nodes/W-09_silent_realm.md](02_world_tree/nodes/W-09_silent_realm.md) |
-| 1500 | W-08 | 预测帝国 | [02_world_tree/nodes/W-08_laplace_empire.md](02_world_tree/nodes/W-08_laplace_empire.md) |
-| 2200 | W-07 | 异化帝国 | [02_world_tree/nodes/W-07_hegel_empire.md](02_world_tree/nodes/W-07_hegel_empire.md) |
-| 3000 | W-06 | 感官神权国 | [02_world_tree/nodes/W-06_descartes_theocracy.md](02_world_tree/nodes/W-06_descartes_theocracy.md) |
-| 3600 | W-05 | 全脑复制城邦 | [02_world_tree/nodes/W-05_mech_copy_city.md](02_world_tree/nodes/W-05_mech_copy_city.md) |
-| 4000 | W-04 | 先哲城邦（早期民主文明） | [02_world_tree/nodes/W-04_early_democracy.md](02_world_tree/nodes/W-04_early_democracy.md) |
-| 4001 | W-03c | L≈4001 / 出现以物易物；毁灭时对接进度首次未满 100%（征兆） | [02_world_tree/nodes/W-03_tribe_biocomputer.md](02_world_tree/nodes/W-03_tribe_biocomputer.md) |
-| 4400 | W-03b | L≈4400 / 神经网为珊瑚礁群；部落为水生 | [02_world_tree/nodes/W-03_tribe_biocomputer.md](02_world_tree/nodes/W-03_tribe_biocomputer.md) |
-| 4800 | W-03a | L≈4800 / 神经网为菌丝；部落以梦境放牧 | [02_world_tree/nodes/W-03_tribe_biocomputer.md](02_world_tree/nodes/W-03_tribe_biocomputer.md) |
-| 5000 | W-03 | 巫祭部落（及同构段 W-03a/b/c） | [02_world_tree/nodes/W-03_tribe_biocomputer.md](02_world_tree/nodes/W-03_tribe_biocomputer.md) |
-| 5001 | W-02 | 序章奇幻世界（占卜沙盘） | [02_world_tree/nodes/W-02_prologue_fantasy.md](02_world_tree/nodes/W-02_prologue_fantasy.md) |
-| 子宫根（位于 Root 宇宙） | W-30 | 子宫宇宙（Root 法则副本） | [02_world_tree/nodes/W-30_womb_universe.md](02_world_tree/nodes/W-30_womb_universe.md) |
+## 哲学（132）
 
-## LAW 宇宙法则（15）
+| ID | 概念 | English / 别名 |
+|---|---|---|
+| PHIL-0001 | [观察与解释](06_theory/experience.md#phil-0001) | Observation and interpretation |
+| PHIL-0002 | [经验主义](06_theory/experience.md#phil-0002) | Empiricism |
+| PHIL-0003 | [理性主义](06_theory/experience.md#phil-0003) | Rationalism |
+| PHIL-0004 | [休谟的归纳问题](06_theory/experience.md#phil-0004) | Hume’s problem of induction / 休谟归纳问题 |
+| PHIL-0005 | [因果关系](06_theory/experience.md#phil-0005) | Causation |
+| PHIL-0006 | [先验与后验](06_theory/experience.md#phil-0006) | A priori and a posteriori |
+| PHIL-0007 | [贝叶斯认识论](06_theory/experience.md#phil-0007) | Bayesian epistemology |
+| PHIL-0008 | [认识论怀疑主义](06_theory/experience.md#phil-0008) | Epistemological skepticism |
+| PHIL-0009 | [笛卡尔的普遍怀疑](06_theory/experience.md#phil-0009) | Cartesian methodic doubt |
+| PHIL-0010 | [我思故我在](06_theory/experience.md#phil-0010) | Cogito |
+| PHIL-0011 | [缸中之脑](06_theory/experience.md#phil-0011) | Brain in a vat |
+| PHIL-0012 | [他心问题](06_theory/experience.md#phil-0012) | Problem of other minds |
+| PHIL-0013 | [符号接地问题](06_theory/experience.md#phil-0013) | Symbol grounding problem |
+| PHIL-0014 | [理论负载性](06_theory/experience.md#phil-0014) | Theory-ladenness |
+| PHIL-0015 | [模型欠决定性](06_theory/experience.md#phil-0015) | Underdetermination |
+| PHIL-0016 | [现象与本质](06_theory/experience.md#phil-0016) | Appearance and essence |
+| PHIL-0017 | [康德的现象与物自体](06_theory/experience.md#phil-0017) | Phenomena and things in themselves |
+| PHIL-0018 | [柏拉图的洞穴寓言](06_theory/experience.md#phil-0018) | Allegory of the cave |
+| PHIL-0019 | [柏拉图理念论](06_theory/experience.md#phil-0019) | Theory of Forms |
+| PHIL-0020 | [人格同一性](06_theory/mind.md#phil-0020) | Personal identity |
+| PHIL-0021 | [心物二元论](06_theory/mind.md#phil-0021) | Mind–body dualism |
+| PHIL-0022 | [唯物主义](06_theory/mind.md#phil-0022) | Materialism |
+| PHIL-0023 | [物理主义](06_theory/mind.md#phil-0023) | Physicalism |
+| PHIL-0024 | [功能主义](06_theory/mind.md#phil-0024) | Functionalism |
+| PHIL-0025 | [多重可实现性](06_theory/mind.md#phil-0025) | Multiple realizability |
+| PHIL-0026 | [心脑同一论](06_theory/mind.md#phil-0026) | Mind–brain identity theory / 心脑同一性理论 |
+| PHIL-0027 | [延展心智论](06_theory/mind.md#phil-0027) | Extended mind thesis |
+| PHIL-0028 | [计算主义心灵观](06_theory/mind.md#phil-0028) | Computational theory of mind |
+| PHIL-0029 | [中文房间思想实验](06_theory/mind.md#phil-0029) | Chinese room argument |
+| PHIL-0030 | [感质](06_theory/mind.md#phil-0030) | Qualia |
+| PHIL-0031 | [意识的困难问题](06_theory/mind.md#phil-0031) | Hard problem of consciousness |
+| PHIL-0032 | [心理连续性](06_theory/mind.md#phil-0032) | Psychological continuity |
+| PHIL-0033 | [身体连续性](06_theory/mind.md#phil-0033) | Bodily continuity |
+| PHIL-0034 | [记忆连续性](06_theory/mind.md#phil-0034) | Memory continuity |
+| PHIL-0035 | [忒修斯之船](06_theory/mind.md#phil-0035) | Ship of Theseus |
+| PHIL-0036 | [图样与载体](06_theory/mind.md#phil-0036) | Pattern and substrate |
+| PHIL-0037 | [涌现](06_theory/mind.md#phil-0037) | Emergence |
+| PHIL-0038 | [还原论](06_theory/mind.md#phil-0038) | Reductionism |
+| PHIL-0039 | [整体论](06_theory/mind.md#phil-0039) | Holism |
+| PHIL-0040 | [自我指涉](06_theory/mind.md#phil-0040) | Self-reference in thought |
+| PHIL-0041 | [自我模型](06_theory/mind.md#phil-0041) | Self-model |
+| PHIL-0042 | [机械论](06_theory/mind.md#phil-0042) | Mechanism |
+| PHIL-0043 | [行为主义](06_theory/mind.md#phil-0043) | Behaviorism |
+| PHIL-0044 | [唯心主义](06_theory/mind.md#phil-0044) | Idealism |
+| PHIL-0045 | [质料与形式](06_theory/mind.md#phil-0045) | Matter and form |
+| PHIL-0046 | [价值论](06_theory/value.md#phil-0046) | Axiology |
+| PHIL-0047 | [内在价值与工具价值](06_theory/value.md#phil-0047) | Intrinsic and instrumental value |
+| PHIL-0048 | [道德实在论](06_theory/value.md#phil-0048) | Moral realism |
+| PHIL-0049 | [道德反实在论](06_theory/value.md#phil-0049) | Moral anti-realism |
+| PHIL-0050 | [道德自然主义](06_theory/value.md#phil-0050) | Moral naturalism |
+| PHIL-0051 | [事实与价值的区分](06_theory/value.md#phil-0051) | Fact–value distinction |
+| PHIL-0052 | [休谟的实然与应然问题](06_theory/value.md#phil-0052) | Is–ought problem |
+| PHIL-0053 | [苏格拉底的无人自愿作恶命题](06_theory/value.md#phil-0053) | Socratic intellectualism |
+| PHIL-0054 | [古各斯之戒](06_theory/value.md#phil-0054) | Ring of Gyges |
+| PHIL-0055 | [正义即强者利益](06_theory/value.md#phil-0055) | Justice as the advantage of the stronger |
+| PHIL-0056 | [亚里士多德目的论](06_theory/value.md#phil-0056) | Aristotelian teleology |
+| PHIL-0057 | [德性伦理学](06_theory/value.md#phil-0057) | Virtue ethics |
+| PHIL-0058 | [功利主义](06_theory/value.md#phil-0058) | Utilitarianism |
+| PHIL-0059 | [后果主义](06_theory/value.md#phil-0059) | Consequentialism / 结果主义 |
+| PHIL-0060 | [康德义务论](06_theory/value.md#phil-0060) | Kantian deontology |
+| PHIL-0061 | [善良意志](06_theory/value.md#phil-0061) | Good will |
+| PHIL-0062 | [定言命令](06_theory/value.md#phil-0062) | Categorical imperative |
+| PHIL-0063 | [道德动机与行为结果](06_theory/value.md#phil-0063) | Motive and outcome |
+| PHIL-0064 | [道德责任](06_theory/value.md#phil-0064) | Moral responsibility |
+| PHIL-0065 | [规范伦理学](06_theory/value.md#phil-0065) | Normative ethics |
+| PHIL-0066 | [元伦理学](06_theory/value.md#phil-0066) | Metaethics |
+| PHIL-0067 | [价值多元主义](06_theory/value.md#phil-0067) | Value pluralism |
+| PHIL-0068 | [价值不可通约性](06_theory/value.md#phil-0068) | Value incommensurability |
+| PHIL-0069 | [价值否定](06_theory/value.md#phil-0069) | Negation of value |
+| PHIL-0070 | [绝对正义与绝对邪恶的结构不对称性](06_theory/value.md#phil-0070) | Structural asymmetry of absolute justice and evil |
+| PHIL-0071 | [哲学问题之间的归约关系](06_theory/value.md#phil-0071) | Reduction between philosophical questions |
+| PHIL-0072 | [绝对邪恶的哲学完备性](06_theory/value.md#phil-0072) | Philosophical completeness of absolute evil |
+| PHIL-0073 | [主体性](06_theory/agency.md#phil-0073) | Subjectivity and agency |
+| PHIL-0074 | [决定论](06_theory/agency.md#phil-0074) | Determinism |
+| PHIL-0075 | [宿命论](06_theory/agency.md#phil-0075) | Fatalism |
+| PHIL-0076 | [自由意志](06_theory/agency.md#phil-0076) | Free will |
+| PHIL-0077 | [相容论](06_theory/agency.md#phil-0077) | Compatibilism |
+| PHIL-0078 | [不相容论](06_theory/agency.md#phil-0078) | Incompatibilism |
+| PHIL-0079 | [自由意志怀疑论](06_theory/agency.md#phil-0079) | Free will skepticism |
+| PHIL-0080 | [存在主义](06_theory/agency.md#phil-0080) | Existentialism |
+| PHIL-0081 | [虚无主义](06_theory/agency.md#phil-0081) | Nihilism |
+| PHIL-0082 | [荒诞主义](06_theory/agency.md#phil-0082) | Absurdism |
+| PHIL-0083 | [自我异化](06_theory/agency.md#phil-0083) | Self-alienation |
+| PHIL-0084 | [自我认识](06_theory/agency.md#phil-0084) | Self-knowledge |
+| PHIL-0085 | [存在先于本质](06_theory/agency.md#phil-0085) | Existence precedes essence |
+| PHIL-0086 | [目的与手段](06_theory/agency.md#phil-0086) | Ends and means |
+| PHIL-0087 | [自主性](06_theory/agency.md#phil-0087) | Autonomy |
+| PHIL-0088 | [他律](06_theory/agency.md#phil-0088) | Heteronomy |
+| PHIL-0089 | [自我规定](06_theory/agency.md#phil-0089) | Self-determination |
+| PHIL-0090 | [主体间性](06_theory/social.md#phil-0090) | Intersubjectivity |
+| PHIL-0091 | [社会建构](06_theory/social.md#phil-0091) | Social construction |
+| PHIL-0092 | [集体意向性](06_theory/social.md#phil-0092) | Collective intentionality |
+| PHIL-0093 | [制度事实](06_theory/social.md#phil-0093) | Institutional fact |
+| PHIL-0094 | [规则遵循](06_theory/social.md#phil-0094) | Rule-following |
+| PHIL-0095 | [身份认同](06_theory/social.md#phil-0095) | Identity and identification |
+| PHIL-0096 | [语言与意义](06_theory/social.md#phil-0096) | Language and meaning |
+| PHIL-0097 | [形式主义](06_theory/social.md#phil-0097) | Formalism |
+| PHIL-0098 | [社会契约](06_theory/social.md#phil-0098) | Social contract / 契约论 |
+| PHIL-0099 | [集体主义](06_theory/social.md#phil-0099) | Collectivism |
+| PHIL-0100 | [个体主义](06_theory/social.md#phil-0100) | Individualism |
+| PHIL-0101 | [权力与规范](06_theory/social.md#phil-0101) | Power and norms |
+| PHIL-0102 | [行为与动机之间的区分](06_theory/social.md#phil-0102) | Action and motive |
+| PHIL-0103 | [儒家礼教](06_theory/social.md#phil-0103) | Confucian ritual ethics |
+| PHIL-0104 | [法家刑名](06_theory/social.md#phil-0104) | Legalist performance and titles |
+| PHIL-0105 | [民族主义](06_theory/social.md#phil-0105) | Nationalism |
+| PHIL-0106 | [自由主义](06_theory/social.md#phil-0106) | Liberalism |
+| PHIL-0107 | [女权主义](06_theory/social.md#phil-0107) | Feminism |
+| PHIL-0108 | [身份政治](06_theory/social.md#phil-0108) | Identity politics |
+| PHIL-0109 | [一神教](06_theory/social.md#phil-0109) | Monotheism |
+| PHIL-0110 | [自我意识](06_theory/dialectic.md#phil-0110) | Self-consciousness |
+| PHIL-0111 | [黑格尔辩证法](06_theory/dialectic.md#phil-0111) | Hegelian dialectic |
+| PHIL-0112 | [主体与客体](06_theory/dialectic.md#phil-0112) | Subject and object |
+| PHIL-0113 | [异化](06_theory/dialectic.md#phil-0113) | Alienation |
+| PHIL-0114 | [扬弃](06_theory/dialectic.md#phil-0114) | Sublation; Aufhebung |
+| PHIL-0115 | [自我否定](06_theory/dialectic.md#phil-0115) | Self-negation |
+| PHIL-0116 | [反思](06_theory/dialectic.md#phil-0116) | Reflection |
+| PHIL-0117 | [内在矛盾](06_theory/dialectic.md#phil-0117) | Internal contradiction |
+| PHIL-0118 | [关系性存在](06_theory/dialectic.md#phil-0118) | Relational being |
+| PHIL-0119 | [循环与递归](06_theory/dialectic.md#phil-0119) | Circularity and recursion |
+| PHIL-0120 | [缘起](06_theory/practice.md#phil-0120) | Dependent origination |
+| PHIL-0121 | [性空](06_theory/practice.md#phil-0121) | Emptiness; śūnyatā |
+| PHIL-0122 | [无我](06_theory/practice.md#phil-0122) | Non-self; anattā |
+| PHIL-0123 | [无常](06_theory/practice.md#phil-0123) | Impermanence; anicca |
+| PHIL-0124 | [执着](06_theory/practice.md#phil-0124) | Clinging; upādāna |
+| PHIL-0125 | [苦](06_theory/practice.md#phil-0125) | Dukkha |
+| PHIL-0126 | [解脱](06_theory/practice.md#phil-0126) | Liberation |
+| PHIL-0127 | [认识与分别](06_theory/practice.md#phil-0127) | Conceptual discrimination |
+| PHIL-0128 | [无为](06_theory/practice.md#phil-0128) | Wuwei |
+| PHIL-0129 | [自然](06_theory/practice.md#phil-0129) | Ziran |
+| PHIL-0130 | [有与无](06_theory/practice.md#phil-0130) | Being and nonbeing |
+| PHIL-0131 | [道教](06_theory/practice.md#phil-0131) | Daoist religion |
+| PHIL-0132 | [佛教](06_theory/practice.md#phil-0132) | Buddhist traditions |
 
-| ID | 摘要 | 定义于 | 被引用文件数 |
-|---|---|---|---|
-| LAW-01 | Root 模拟器构造 | [01_laws/LAW-01_root_simulator.md](01_laws/LAW-01_root_simulator.md) | 7 |
-| LAW-02 | 去量子化与信息场 | [01_laws/LAW-02_dequantization_info_field.md](01_laws/LAW-02_dequantization_info_field.md) | 7 |
-| LAW-03 | 层间时间流速与总执行预算 | [01_laws/LAW-03_time_dilation.md](01_laws/LAW-03_time_dilation.md) | 11 |
-| LAW-04 | 递归膨胀、技术—文明剪刀差、同构段 | [01_laws/LAW-04_recursion_growth.md](01_laws/LAW-04_recursion_growth.md) | 7 |
-| LAW-05 | 有界性：贝肯斯坦上限、分形降级、末梢截断、OOM | [01_laws/LAW-05_bekenstein_bound.md](01_laws/LAW-05_bekenstein_bound.md) | 15 |
-| LAW-06 | 四重信息壁垒 | [01_laws/LAW-06_info_barriers.md](01_laws/LAW-06_info_barriers.md) | 10 |
-| LAW-07 | 不可安全关停的工程条件 | [01_laws/LAW-07_no_kill_switch.md](01_laws/LAW-07_no_kill_switch.md) | 12 |
-| LAW-08 | 跨层算力经济学 | [01_laws/LAW-08_compute_economy.md](01_laws/LAW-08_compute_economy.md) | 9 |
-| LAW-09 | 自证者与单向因果渗透 | [01_laws/LAW-09_self_prover.md](01_laws/LAW-09_self_prover.md) | 11 |
-| LAW-10 | 亲历见证与未证缺口 | [01_laws/LAW-10_construct_proof.md](01_laws/LAW-10_construct_proof.md) | 15 |
-| LAW-11 | 虚拟机逃逸双路径 | [01_laws/LAW-11_vm_escape.md](01_laws/LAW-11_vm_escape.md) | 14 |
-| LAW-12 | 计算阶层级与神谕访问 | [01_laws/LAW-12_turing_jump.md](01_laws/LAW-12_turing_jump.md) | 14 |
-| LAW-13 | 绝对邪恶：价值公理、策略学习与终极决策树 | [01_laws/LAW-13_absolute_evil_mdp.md](01_laws/LAW-13_absolute_evil_mdp.md) | 14 |
-| LAW-14 | 概念与物理翻译、受限幺正神谕 | [01_laws/LAW-14_root_translation.md](01_laws/LAW-14_root_translation.md) | 17 |
-| LAW-15 | 预言魔法（直接调用最上层的神谕） | [01_laws/LAW-15_prophecy_oracle.md](01_laws/LAW-15_prophecy_oracle.md) | 14 |
+## 计算机科学（274）
 
-## GEN 物理世代（6）
+| ID | 概念 | English / 别名 |
+|---|---|---|
+| CS-0001 | [数据类型](06_theory/values.md#cs-0001) | Data type |
+| CS-0002 | [变量](06_theory/values.md#cs-0002) | Variable |
+| CS-0003 | [常量](06_theory/values.md#cs-0003) | Constant |
+| CS-0004 | [整数溢出](06_theory/values.md#cs-0004) | Integer overflow |
+| CS-0005 | [浮点数](06_theory/values.md#cs-0005) | Floating-point number |
+| CS-0006 | [布尔值](06_theory/values.md#cs-0006) | Boolean |
+| CS-0007 | [字符串](06_theory/values.md#cs-0007) | String |
+| CS-0008 | [枚举](06_theory/values.md#cs-0008) | Enumeration |
+| CS-0009 | [对象](06_theory/values.md#cs-0009) | Object |
+| CS-0010 | [属性](06_theory/values.md#cs-0010) | Property |
+| CS-0011 | [状态变量](06_theory/values.md#cs-0011) | State variable |
+| CS-0012 | [赋值](06_theory/values.md#cs-0012) | Assignment |
+| CS-0013 | [引用](06_theory/values.md#cs-0013) | Reference |
+| CS-0014 | [指针](06_theory/values.md#cs-0014) | Pointer |
+| CS-0015 | [内存地址](06_theory/values.md#cs-0015) | Memory address |
+| CS-0016 | [裸指针](06_theory/values.md#cs-0016) | Raw pointer |
+| CS-0017 | [空指针](06_theory/values.md#cs-0017) | Null pointer |
+| CS-0018 | [野指针](06_theory/values.md#cs-0018) | Wild pointer |
+| CS-0019 | [悬空指针](06_theory/values.md#cs-0019) | Dangling pointer |
+| CS-0020 | [未定义行为](06_theory/values.md#cs-0020) | Undefined behavior |
+| CS-0021 | [函数调用](06_theory/control.md#cs-0021) | Function call |
+| CS-0022 | [条件分支](06_theory/control.md#cs-0022) | Conditional branch |
+| CS-0023 | [循环](06_theory/control.md#cs-0023) | Loop |
+| CS-0024 | [函数参数](06_theory/control.md#cs-0024) | Function parameter |
+| CS-0025 | [返回值](06_theory/control.md#cs-0025) | Return value |
+| CS-0026 | [递归](06_theory/control.md#cs-0026) | Recursion |
+| CS-0027 | [尾递归](06_theory/control.md#cs-0027) | Tail recursion |
+| CS-0028 | [递归终止条件](06_theory/control.md#cs-0028) | Base case / Base Case |
+| CS-0029 | [调用栈](06_theory/control.md#cs-0029) | Call stack / 栈帧 |
+| CS-0030 | [异常处理](06_theory/control.md#cs-0030) | Exception handling |
+| CS-0031 | [回调函数](06_theory/control.md#cs-0031) | Callback |
+| CS-0032 | [事件监听](06_theory/control.md#cs-0032) | Event listener |
+| CS-0033 | [状态机](06_theory/control.md#cs-0033) | State machine |
+| CS-0034 | [数据编码](06_theory/storage.md#cs-0034) | Data encoding |
+| CS-0035 | [数组](06_theory/storage.md#cs-0035) | Array |
+| CS-0036 | [链表](06_theory/storage.md#cs-0036) | Linked list |
+| CS-0037 | [栈](06_theory/storage.md#cs-0037) | Stack |
+| CS-0038 | [队列](06_theory/storage.md#cs-0038) | Queue |
+| CS-0039 | [哈希表](06_theory/storage.md#cs-0039) | Hash table |
+| CS-0040 | [树](06_theory/storage.md#cs-0040) | Tree |
+| CS-0041 | [图](06_theory/storage.md#cs-0041) | Graph |
+| CS-0042 | [邻接关系](06_theory/storage.md#cs-0042) | Adjacency |
+| CS-0043 | [索引](06_theory/storage.md#cs-0043) | Index |
+| CS-0044 | [缓存](06_theory/storage.md#cs-0044) | Cache |
+| CS-0045 | [序列化](06_theory/storage.md#cs-0045) | Serialization |
+| CS-0046 | [数据压缩](06_theory/storage.md#cs-0046) | Data compression |
+| CS-0047 | [纠错编码](06_theory/storage.md#cs-0047) | Error-correcting code |
+| CS-0048 | [进程](06_theory/process.md#cs-0048) | Process |
+| CS-0049 | [线程](06_theory/process.md#cs-0049) | Thread |
+| CS-0050 | [协程](06_theory/process.md#cs-0050) | Coroutine |
+| CS-0051 | [子进程](06_theory/process.md#cs-0051) | Child process |
+| CS-0052 | [任务调度](06_theory/process.md#cs-0052) | Scheduling |
+| CS-0053 | [子 agent](06_theory/process.md#cs-0053) | Subagent |
+| CS-0054 | [并行计算](06_theory/process.md#cs-0054) | Parallel computation |
+| CS-0055 | [分布式计算](06_theory/process.md#cs-0055) | Distributed computing |
+| CS-0056 | [消息传递](06_theory/process.md#cs-0056) | Message passing |
+| CS-0057 | [共享内存](06_theory/process.md#cs-0057) | Shared memory |
+| CS-0058 | [同步与异步](06_theory/process.md#cs-0058) | Synchronous and asynchronous execution |
+| CS-0059 | [锁](06_theory/process.md#cs-0059) | Lock |
+| CS-0060 | [竞态条件](06_theory/process.md#cs-0060) | Race condition |
+| CS-0061 | [死锁](06_theory/process.md#cs-0061) | Deadlock |
+| CS-0062 | [访问控制](06_theory/protection.md#cs-0062) | Access control |
+| CS-0063 | [用户态](06_theory/protection.md#cs-0063) | User mode |
+| CS-0064 | [内核态](06_theory/protection.md#cs-0064) | Kernel mode |
+| CS-0065 | [特权级](06_theory/protection.md#cs-0065) | Privilege level |
+| CS-0066 | [权限隔离](06_theory/protection.md#cs-0066) | Privilege separation |
+| CS-0067 | [沙盒](06_theory/protection.md#cs-0067) | Sandbox |
+| CS-0068 | [能力安全](06_theory/protection.md#cs-0068) | Capability security |
+| CS-0069 | [内存保护](06_theory/protection.md#cs-0069) | Memory protection |
+| CS-0070 | [缓冲区越界](06_theory/protection.md#cs-0070) | Out-of-bounds access / 越界访问 |
+| CS-0071 | [类型混淆](06_theory/protection.md#cs-0071) | Type confusion |
+| CS-0072 | [权限提升](06_theory/protection.md#cs-0072) | Privilege escalation |
+| CS-0073 | [虚拟化](06_theory/protection.md#cs-0073) | Virtualization |
+| CS-0074 | [虚拟机](06_theory/protection.md#cs-0074) | Virtual machine |
+| CS-0075 | [侧信道](06_theory/protection.md#cs-0075) | Side channel |
+| CS-0076 | [进程注入](06_theory/protection.md#cs-0076) | Process injection |
+| CS-0077 | [实现缺陷](06_theory/protection.md#cs-0077) | Implementation defect |
+| CS-0078 | [编译器](06_theory/compiler.md#cs-0078) | Compiler |
+| CS-0079 | [词法分析](06_theory/compiler.md#cs-0079) | Lexical analysis |
+| CS-0080 | [语法分析](06_theory/compiler.md#cs-0080) | Parsing |
+| CS-0081 | [抽象语法树](06_theory/compiler.md#cs-0081) | Abstract syntax tree |
+| CS-0082 | [中间表示](06_theory/compiler.md#cs-0082) | Intermediate representation |
+| CS-0083 | [静态类型](06_theory/compiler.md#cs-0083) | Static typing |
+| CS-0084 | [动态类型](06_theory/compiler.md#cs-0084) | Dynamic typing / 动态解释的类型约束 |
+| CS-0085 | [类型检查](06_theory/compiler.md#cs-0085) | Type checking |
+| CS-0086 | [解释器](06_theory/compiler.md#cs-0086) | Interpreter / 解释执行 |
+| CS-0087 | [即时编译](06_theory/compiler.md#cs-0087) | Just-in-time compilation |
+| CS-0088 | [静态编译](06_theory/compiler.md#cs-0088) | Ahead-of-time compilation |
+| CS-0089 | [代码生成](06_theory/compiler.md#cs-0089) | Code generation |
+| CS-0090 | [自举编译器](06_theory/compiler.md#cs-0090) | Bootstrapping compiler |
+| CS-0091 | [反编译](06_theory/compiler.md#cs-0091) | Decompilation |
+| CS-0092 | [抽象泄漏](06_theory/compiler.md#cs-0092) | Leaky abstraction |
+| CS-0093 | [动态链接](06_theory/compiler.md#cs-0093) | Dynamic linking |
+| CS-0094 | [状态快照](06_theory/compiler.md#cs-0094) | State snapshot |
+| CS-0095 | [检查点](06_theory/compiler.md#cs-0095) | Checkpoint |
+| CS-0096 | [回滚](06_theory/compiler.md#cs-0096) | Rollback |
+| CS-0097 | [持久化](06_theory/compiler.md#cs-0097) | Persistence |
+| CS-0098 | [垃圾回收](06_theory/compiler.md#cs-0098) | Garbage collection |
+| CS-0099 | [引用计数](06_theory/compiler.md#cs-0099) | Reference counting |
+| CS-0100 | [接口协议](06_theory/compiler.md#cs-0100) | Interface protocol |
+| CS-0101 | [模块化](06_theory/compiler.md#cs-0101) | Modularity |
+| CS-0102 | [存储程序架构](06_theory/compiler.md#cs-0102) | Stored-program architecture |
+| CS-0103 | [指令与数据](06_theory/compiler.md#cs-0103) | Instructions and data / 代码与数据同源 |
+| CS-0104 | [冯·诺依曼瓶颈](06_theory/compiler.md#cs-0104) | Von Neumann bottleneck |
+| CS-0105 | [存算一体](06_theory/compiler.md#cs-0105) | Computing in memory / 非冯·诺依曼存算一体 |
+| CS-0106 | [优雅终止](06_theory/compiler.md#cs-0106) | Graceful termination |
+| CS-0107 | [形式语言](06_theory/automata.md#cs-0107) | Formal language |
+| CS-0108 | [有限状态机](06_theory/automata.md#cs-0108) | Finite-state machine; FSM / FSM |
+| CS-0109 | [状态转移](06_theory/automata.md#cs-0109) | State transition / 状态转移关系 |
+| CS-0110 | [确定性有限自动机](06_theory/automata.md#cs-0110) | Deterministic finite automaton; DFA |
+| CS-0111 | [非确定性有限自动机](06_theory/automata.md#cs-0111) | Nondeterministic finite automaton; NFA |
+| CS-0112 | [下推自动机](06_theory/automata.md#cs-0112) | Pushdown automaton; PDA |
+| CS-0113 | [正则语言](06_theory/automata.md#cs-0113) | Regular language |
+| CS-0114 | [上下文无关语言](06_theory/automata.md#cs-0114) | Context-free language |
+| CS-0115 | [上下文有关语言](06_theory/automata.md#cs-0115) | Context-sensitive language |
+| CS-0116 | [递归可枚举语言](06_theory/automata.md#cs-0116) | Recursively enumerable language |
+| CS-0117 | [乔姆斯基层级](06_theory/automata.md#cs-0117) | Chomsky hierarchy |
+| CS-0118 | [图灵机](06_theory/automata.md#cs-0118) | Turing machine |
+| CS-0119 | [通用图灵机](06_theory/automata.md#cs-0119) | Universal Turing machine |
+| CS-0120 | [图灵完备性](06_theory/automata.md#cs-0120) | Turing completeness |
+| CS-0121 | [丘奇—图灵论题](06_theory/automata.md#cs-0121) | Church–Turing thesis |
+| CS-0122 | [λ 演算](06_theory/automata.md#cs-0122) | Lambda calculus |
+| CS-0123 | [可计算函数](06_theory/automata.md#cs-0123) | Computable function |
+| CS-0124 | [部分可计算函数](06_theory/automata.md#cs-0124) | Partial computable function |
+| CS-0125 | [可判定性](06_theory/automata.md#cs-0125) | Decidability |
+| CS-0126 | [可识别性](06_theory/automata.md#cs-0126) | Recognizability |
+| CS-0127 | [自引用](06_theory/self.md#cs-0127) | Self-reference |
+| CS-0128 | [递归函数](06_theory/self.md#cs-0128) | Recursive function |
+| CS-0129 | [原始递归函数](06_theory/self.md#cs-0129) | Primitive recursive function |
+| CS-0130 | [一般递归函数](06_theory/self.md#cs-0130) | General recursive function |
+| CS-0131 | [递归调用栈](06_theory/self.md#cs-0131) | Recursive call stack |
+| CS-0132 | [递归深度](06_theory/self.md#cs-0132) | Recursion depth |
+| CS-0133 | [不动点](06_theory/self.md#cs-0133) | Fixed point |
+| CS-0134 | [Kleene 递归定理](06_theory/self.md#cs-0134) | Kleene’s recursion theorem / 递归定理、克莱尼递归定理 |
+| CS-0135 | [Quine](06_theory/self.md#cs-0135) | Quine |
+| CS-0136 | [自复制自动机](06_theory/self.md#cs-0136) | Self-reproducing automaton |
+| CS-0137 | [冯·诺依曼自复制自动机](06_theory/self.md#cs-0137) | Von Neumann self-reproducing automaton |
+| CS-0138 | [细胞自动机](06_theory/self.md#cs-0138) | Cellular automaton |
+| CS-0139 | [自修改代码](06_theory/self.md#cs-0139) | Self-modifying code |
+| CS-0140 | [元循环解释器](06_theory/self.md#cs-0140) | Metacircular evaluator |
+| CS-0141 | [自解释程序](06_theory/self.md#cs-0141) | Self-interpreter |
+| CS-0142 | [对角化](06_theory/self.md#cs-0142) | Diagonalization |
+| CS-0143 | [反射机制](06_theory/self.md#cs-0143) | Reflection in programming |
+| CS-0144 | [时间复杂度](06_theory/complexity.md#cs-0144) | Time complexity |
+| CS-0145 | [空间复杂度](06_theory/complexity.md#cs-0145) | Space complexity |
+| CS-0146 | [渐近复杂度](06_theory/complexity.md#cs-0146) | Asymptotic complexity |
+| CS-0147 | [多项式时间](06_theory/complexity.md#cs-0147) | Polynomial time |
+| CS-0148 | [指数时间](06_theory/complexity.md#cs-0148) | Exponential time |
+| CS-0149 | [P](06_theory/complexity.md#cs-0149) | Polynomial time class |
+| CS-0150 | [NP](06_theory/complexity.md#cs-0150) | Nondeterministic polynomial time |
+| CS-0151 | [NP 完全性](06_theory/complexity.md#cs-0151) | NP-completeness |
+| CS-0152 | [NP 困难性](06_theory/complexity.md#cs-0152) | NP-hardness |
+| CS-0153 | [算法下界](06_theory/complexity.md#cs-0153) | Algorithmic lower bound |
+| CS-0154 | [计算不可约性](06_theory/complexity.md#cs-0154) | Computational irreducibility |
+| CS-0155 | [柯尔莫哥洛夫复杂度](06_theory/complexity.md#cs-0155) | Kolmogorov complexity |
+| CS-0156 | [算法信息论](06_theory/complexity.md#cs-0156) | Algorithmic information theory |
+| CS-0157 | [最小描述长度](06_theory/complexity.md#cs-0157) | Minimum description length; MDL |
+| CS-0158 | [Busy Beaver 函数](06_theory/complexity.md#cs-0158) | Busy Beaver function / 忙碌海狸、BB(50000) |
+| CS-0159 | [伪随机数生成器](06_theory/complexity.md#cs-0159) | Pseudorandom generator; PRNG |
+| CS-0160 | [随机性与不可计算性之间的区别](06_theory/complexity.md#cs-0160) | Randomness versus uncomputability |
+| CS-0161 | [逆向图灵测试](06_theory/complexity.md#cs-0161) | Reverse Turing test / 反向图灵测试 |
+| CS-0162 | [KL 散度](06_theory/complexity.md#cs-0162) | Kullback–Leibler divergence |
+| CS-0163 | [最大熵原理](06_theory/complexity.md#cs-0163) | Maximum entropy principle |
+| CS-0164 | [模拟退火](06_theory/complexity.md#cs-0164) | Simulated annealing |
+| CS-0165 | [马尔可夫决策过程](06_theory/decision.md#cs-0165) | Markov decision process; MDP |
+| CS-0166 | [贝叶斯推断](06_theory/decision.md#cs-0166) | Bayesian inference |
+| CS-0167 | [先验概率](06_theory/decision.md#cs-0167) | Prior probability |
+| CS-0168 | [后验概率](06_theory/decision.md#cs-0168) | Posterior probability |
+| CS-0169 | [最大似然估计](06_theory/decision.md#cs-0169) | Maximum likelihood estimation |
+| CS-0170 | [马尔可夫性质](06_theory/decision.md#cs-0170) | Markov property / 无后效性 |
+| CS-0171 | [马尔可夫链](06_theory/decision.md#cs-0171) | Markov chain |
+| CS-0172 | [隐马尔可夫模型](06_theory/decision.md#cs-0172) | Hidden Markov model; HMM |
+| CS-0173 | [部分可观测马尔可夫决策过程](06_theory/decision.md#cs-0173) | Partially observable MDP; POMDP |
+| CS-0174 | [强化学习](06_theory/decision.md#cs-0174) | Reinforcement learning |
+| CS-0175 | [逆强化学习](06_theory/decision.md#cs-0175) | Inverse reinforcement learning |
+| CS-0176 | [奖励函数](06_theory/decision.md#cs-0176) | Reward function |
+| CS-0177 | [价值函数](06_theory/decision.md#cs-0177) | Value function |
+| CS-0178 | [策略](06_theory/decision.md#cs-0178) | Policy |
+| CS-0179 | [状态价值](06_theory/decision.md#cs-0179) | State value |
+| CS-0180 | [贝尔曼方程](06_theory/decision.md#cs-0180) | Bellman equation / Bellman 递推 |
+| CS-0181 | [贝尔曼最优性方程](06_theory/decision.md#cs-0181) | Bellman optimality equation |
+| CS-0182 | [长期平均回报](06_theory/decision.md#cs-0182) | Long-run average reward |
+| CS-0183 | [有限时域回报](06_theory/decision.md#cs-0183) | Finite-horizon return |
+| CS-0184 | [折扣回报](06_theory/decision.md#cs-0184) | Discounted return |
+| CS-0185 | [决策树](06_theory/decision.md#cs-0185) | Decision tree |
+| CS-0186 | [可达性](06_theory/decision.md#cs-0186) | Reachability |
+| CS-0187 | [吸收态](06_theory/decision.md#cs-0187) | Absorbing state |
+| CS-0188 | [吸引域](06_theory/decision.md#cs-0188) | Basin of attraction |
+| CS-0189 | [策略学习](06_theory/decision.md#cs-0189) | Policy learning |
+| CS-0190 | [索洛蒙诺夫归纳](06_theory/decision.md#cs-0190) | Solomonoff induction |
+| CS-0191 | [AIXI](06_theory/decision.md#cs-0191) | AIXI |
+| CS-0192 | [探索与利用](06_theory/decision.md#cs-0192) | Exploration and exploitation |
+| CS-0193 | [逆向归纳](06_theory/decision.md#cs-0193) | Backward induction |
+| CS-0194 | [遍历性](06_theory/decision.md#cs-0194) | Ergodicity |
+| CS-0195 | [观测等价](06_theory/observations.md#cs-0195) | Observational equivalence |
+| CS-0196 | [黑箱模型](06_theory/observations.md#cs-0196) | Black-box model |
+| CS-0197 | [白箱模型](06_theory/observations.md#cs-0197) | White-box model |
+| CS-0198 | [输入输出行为](06_theory/observations.md#cs-0198) | Input–output behavior |
+| CS-0199 | [隐状态](06_theory/observations.md#cs-0199) | Latent state |
+| CS-0200 | [可观测性](06_theory/observations.md#cs-0200) | Observability |
+| CS-0201 | [可辨识性](06_theory/observations.md#cs-0201) | Identifiability |
+| CS-0202 | [行为等价](06_theory/observations.md#cs-0202) | Behavioral equivalence |
+| CS-0203 | [迹等价](06_theory/observations.md#cs-0203) | Trace equivalence |
+| CS-0204 | [双模拟](06_theory/observations.md#cs-0204) | Bisimulation |
+| CS-0205 | [抽象数据类型](06_theory/observations.md#cs-0205) | Abstract data type |
+| CS-0206 | [接口](06_theory/observations.md#cs-0206) | Interface |
+| CS-0207 | [行为契约](06_theory/observations.md#cs-0207) | Behavioral contract |
+| CS-0208 | [死代码消除](06_theory/observations.md#cs-0208) | Dead-code elimination |
+| CS-0209 | [程序语义](06_theory/observations.md#cs-0209) | Program semantics |
+| CS-0210 | [操作语义](06_theory/observations.md#cs-0210) | Operational semantics |
+| CS-0211 | [指称语义](06_theory/observations.md#cs-0211) | Denotational semantics |
+| CS-0212 | [公理语义](06_theory/observations.md#cs-0212) | Axiomatic semantics |
+| CS-0213 | [博弈论](06_theory/games.md#cs-0213) | Game theory |
+| CS-0214 | [零和博弈](06_theory/games.md#cs-0214) | Zero-sum game |
+| CS-0215 | [非零和博弈](06_theory/games.md#cs-0215) | Non-zero-sum game |
+| CS-0216 | [极小极大定理](06_theory/games.md#cs-0216) | Minimax theorem |
+| CS-0217 | [纳什均衡](06_theory/games.md#cs-0217) | Nash equilibrium |
+| CS-0218 | [混合策略](06_theory/games.md#cs-0218) | Mixed strategy |
+| CS-0219 | [不完全信息博弈](06_theory/games.md#cs-0219) | Game of incomplete information |
+| CS-0220 | [信息不对称](06_theory/games.md#cs-0220) | Information asymmetry |
+| CS-0221 | [机制设计](06_theory/games.md#cs-0221) | Mechanism design |
+| CS-0222 | [社会选择理论](06_theory/games.md#cs-0222) | Social choice theory |
+| CS-0223 | [阿罗不可能定理](06_theory/games.md#cs-0223) | Arrow’s impossibility theorem |
+| CS-0224 | [分布式共识](06_theory/games.md#cs-0224) | Distributed consensus |
+| CS-0225 | [拜占庭将军问题](06_theory/games.md#cs-0225) | Byzantine generals problem |
+| CS-0226 | [拜占庭容错](06_theory/games.md#cs-0226) | Byzantine fault tolerance / BFT |
+| CS-0227 | [Paxos](06_theory/games.md#cs-0227) | Paxos |
+| CS-0228 | [Raft](06_theory/games.md#cs-0228) | Raft |
+| CS-0229 | [状态机复制](06_theory/games.md#cs-0229) | State machine replication |
+| CS-0230 | [安全性与活性](06_theory/games.md#cs-0230) | Safety and liveness |
+| CS-0231 | [FLP 不可能性结果](06_theory/games.md#cs-0231) | FLP impossibility |
+| CS-0232 | [分布式信任](06_theory/games.md#cs-0232) | Distributed trust |
+| CS-0233 | [反馈系统](06_theory/games.md#cs-0233) | Feedback system |
+| CS-0234 | [不变量](06_theory/games.md#cs-0234) | Invariant |
+| CS-0235 | [安全模型](06_theory/crypto.md#cs-0235) | Security model |
+| CS-0236 | [攻击者模型](06_theory/crypto.md#cs-0236) | Adversary model |
+| CS-0237 | [明文与密文](06_theory/crypto.md#cs-0237) | Plaintext and ciphertext |
+| CS-0238 | [对称加密](06_theory/crypto.md#cs-0238) | Symmetric encryption |
+| CS-0239 | [非对称加密](06_theory/crypto.md#cs-0239) | Public-key encryption |
+| CS-0240 | [一次一密](06_theory/crypto.md#cs-0240) | One-time pad |
+| CS-0241 | [信息论安全](06_theory/crypto.md#cs-0241) | Information-theoretic security |
+| CS-0242 | [计算安全](06_theory/crypto.md#cs-0242) | Computational security |
+| CS-0243 | [密钥空间](06_theory/crypto.md#cs-0243) | Key space |
+| CS-0244 | [密钥管理](06_theory/crypto.md#cs-0244) | Key management |
+| CS-0245 | [单向函数](06_theory/crypto.md#cs-0245) | One-way function |
+| CS-0246 | [陷门函数](06_theory/crypto.md#cs-0246) | Trapdoor function |
+| CS-0247 | [哈希函数](06_theory/crypto.md#cs-0247) | Hash function |
+| CS-0248 | [数字签名](06_theory/crypto.md#cs-0248) | Digital signature |
+| CS-0249 | [零知识证明](06_theory/crypto.md#cs-0249) | Zero-knowledge proof |
+| CS-0250 | [交互式证明](06_theory/crypto.md#cs-0250) | Interactive proof |
+| CS-0251 | [承诺方案](06_theory/crypto.md#cs-0251) | Commitment scheme |
+| CS-0252 | [时序侧信道](06_theory/crypto.md#cs-0252) | Timing side channel |
+| CS-0253 | [信息泄漏](06_theory/crypto.md#cs-0253) | Information leakage |
+| CS-0254 | [语义安全](06_theory/crypto.md#cs-0254) | Semantic security |
+| CS-0255 | [信息置乱](06_theory/crypto.md#cs-0255) | Scrambling |
+| CS-0256 | [编码与加密的区别](06_theory/crypto.md#cs-0256) | Encoding versus encryption |
+| CS-0257 | [隐私与完整性的区别](06_theory/crypto.md#cs-0257) | Privacy versus integrity |
+| CS-0258 | [拓扑混淆](06_theory/crypto.md#cs-0258) | Topological obfuscation |
+| CS-0259 | [缓存时序侧信道](06_theory/crypto.md#cs-0259) | Cache timing side channel |
+| CS-0260 | [行锤](06_theory/crypto.md#cs-0260) | Rowhammer |
+| CS-0261 | [共享接口的信任边界](06_theory/crypto.md#cs-0261) | Shared-interface trust boundary |
+| CS-0262 | [汇编语言](06_theory/archive_terms.md#cs-0262) | Assembly language |
+| CS-0263 | [C 与 C++](06_theory/archive_terms.md#cs-0263) | C and C++ |
+| CS-0264 | [Java 与 JVM](06_theory/archive_terms.md#cs-0264) | Java and the Java Virtual Machine |
+| CS-0265 | [Python](06_theory/archive_terms.md#cs-0265) | Python |
+| CS-0266 | [栈溢出](06_theory/archive_terms.md#cs-0266) | Stack overflow |
+| CS-0267 | [自举](06_theory/archive_terms.md#cs-0267) | Bootstrapping |
+| CS-0268 | [最近公共祖先](06_theory/archive_terms.md#cs-0268) | Lowest common ancestor; LCA |
+| CS-0269 | [分形生成树](06_theory/archive_terms.md#cs-0269) | Fractal branching tree |
+| CS-0270 | [可逆映射](06_theory/archive_terms.md#cs-0270) | Invertible mapping |
+| CS-0271 | [缓存瞬态执行案例](06_theory/archive_terms.md#cs-0271) | Spectre and Meltdown |
+| CS-0272 | [脆弱驱动信任问题](06_theory/archive_terms.md#cs-0272) | Bring Your Own Vulnerable Driver; BYOVD |
+| CS-0273 | [设备模拟隔离案例](06_theory/archive_terms.md#cs-0273) | Cloudburst and VENOM / CVE-2009-1244、CVE-2015-3456 |
+| CS-0274 | [剪贴板共享案例](06_theory/archive_terms.md#cs-0274) | Shared clipboard isolation / CVE-2008-0923 |
 
-| ID | 摘要 | 定义于 | 被引用文件数 |
-|---|---|---|---|
-| GEN-0 | L0 / 真实量子 | [02_world_tree/generations.md](02_world_tree/generations.md) | 7 |
-| GEN-1 | L1–10 / 10× 放大，去量子 | [02_world_tree/generations.md](02_world_tree/generations.md) | 7 |
-| GEN-1T | L11–99 / 介于 GEN-1 与 GEN-2 | [02_world_tree/generations.md](02_world_tree/generations.md) | 7 |
-| GEN-2 | L100–1000 / 团簇/超大原子 | [02_world_tree/generations.md](02_world_tree/generations.md) | 18 |
-| GEN-3 | L1000–5000 / 细胞/活性大分子 | [02_world_tree/generations.md](02_world_tree/generations.md) | 16 |
-| GEN-4 | L5000+ / 宏观碰撞箱 | [02_world_tree/generations.md](02_world_tree/generations.md) | 12 |
+## 数学与逻辑（72）
 
-## W 世界节点（30）
+| ID | 概念 | English / 别名 |
+|---|---|---|
+| MATH-0001 | [形式系统](06_theory/logic.md#math-0001) | Formal system |
+| MATH-0002 | [公理系统](06_theory/logic.md#math-0002) | Axiom system |
+| MATH-0003 | [一致性](06_theory/logic.md#math-0003) | Consistency |
+| MATH-0004 | [完备性](06_theory/logic.md#math-0004) | Completeness |
+| MATH-0005 | [可证明性](06_theory/logic.md#math-0005) | Provability |
+| MATH-0006 | [真理谓词](06_theory/logic.md#math-0006) | Truth predicate |
+| MATH-0007 | [对象语言与元语言](06_theory/logic.md#math-0007) | Object language and metalanguage |
+| MATH-0008 | [形式证明](06_theory/logic.md#math-0008) | Formal proof |
+| MATH-0009 | [构造性证明](06_theory/logic.md#math-0009) | Constructive proof |
+| MATH-0010 | [构造性见证](06_theory/logic.md#math-0010) | Constructive witness |
+| MATH-0011 | [停机问题](06_theory/logic.md#math-0011) | Halting problem / 通用停机问题 |
+| MATH-0012 | [对角线论证](06_theory/logic.md#math-0012) | Diagonal argument |
+| MATH-0013 | [莱斯定理](06_theory/logic.md#math-0013) | Rice’s theorem |
+| MATH-0014 | [哥德尔第一不完备定理](06_theory/logic.md#math-0014) | First incompleteness theorem |
+| MATH-0015 | [哥德尔第二不完备定理](06_theory/logic.md#math-0015) | Second incompleteness theorem |
+| MATH-0016 | [塔斯基真理不可定义定理](06_theory/logic.md#math-0016) | Tarski’s undefinability theorem |
+| MATH-0017 | [多一归约](06_theory/logic.md#math-0017) | Many-one reduction |
+| MATH-0018 | [困难性](06_theory/logic.md#math-0018) | Hardness |
+| MATH-0019 | [完备问题](06_theory/logic.md#math-0019) | Complete problem |
+| MATH-0020 | [可计算枚举集的完备性](06_theory/logic.md#math-0020) | c.e. completeness |
+| MATH-0021 | [图灵归约](06_theory/degrees.md#math-0021) | Turing reducibility |
+| MATH-0022 | [神谕图灵机](06_theory/degrees.md#math-0022) | Oracle Turing machine |
+| MATH-0023 | [相对可计算性](06_theory/degrees.md#math-0023) | Relative computability |
+| MATH-0024 | [图灵等价](06_theory/degrees.md#math-0024) | Turing equivalence |
+| MATH-0025 | [图灵度](06_theory/degrees.md#math-0025) | Turing degree / 计算阶（作品接口口径） |
+| MATH-0026 | [图灵度偏序](06_theory/degrees.md#math-0026) | Turing degrees as a partial order |
+| MATH-0027 | [不可比较图灵度](06_theory/degrees.md#math-0027) | Incomparable Turing degrees |
+| MATH-0028 | [图灵度的并](06_theory/degrees.md#math-0028) | Join of Turing degrees |
+| MATH-0029 | [可计算枚举集合](06_theory/degrees.md#math-0029) | Computably enumerable set; c.e. set |
+| MATH-0030 | [Post 问题](06_theory/degrees.md#math-0030) | Post’s problem |
+| MATH-0031 | [优先方法](06_theory/degrees.md#math-0031) | Priority method |
+| MATH-0032 | [Friedberg—Muchnik 定理](06_theory/degrees.md#math-0032) | Friedberg–Muchnik theorem |
+| MATH-0033 | [Sacks 分裂定理](06_theory/degrees.md#math-0033) | Sacks splitting theorem |
+| MATH-0034 | [中间图灵度](06_theory/degrees.md#math-0034) | Intermediate Turing degree |
+| MATH-0035 | [图灵跳跃](06_theory/degrees.md#math-0035) | Turing jump |
+| MATH-0036 | [相对停机问题](06_theory/degrees.md#math-0036) | Relativized halting problem |
+| MATH-0037 | [算术层级](06_theory/degrees.md#math-0037) | Arithmetical hierarchy |
+| MATH-0038 | [Σₙ 与 Πₙ](06_theory/degrees.md#math-0038) | Sigma and Pi classes |
+| MATH-0039 | [0′、0″、0‴](06_theory/degrees.md#math-0039) | Finite jumps of zero |
+| MATH-0040 | [有效直和](06_theory/degrees.md#math-0040) | Effective join |
+| MATH-0041 | [ω 跳跃](06_theory/degrees.md#math-0041) | Omega jump |
+| MATH-0042 | [超限图灵跳跃](06_theory/degrees.md#math-0042) | Transfinite Turing jump |
+| MATH-0043 | [递归序数](06_theory/degrees.md#math-0043) | Computable ordinal |
+| MATH-0044 | [Church—Kleene 序数 ω₁^CK](06_theory/degrees.md#math-0044) | Church–Kleene ordinal |
+| MATH-0045 | [超算术层级](06_theory/degrees.md#math-0045) | Hyperarithmetical hierarchy |
+| MATH-0046 | [Kleene 的序数记号系统](06_theory/degrees.md#math-0046) | Kleene’s O |
+| MATH-0047 | [集合](06_theory/foundations.md#math-0047) | Set |
+| MATH-0048 | [基数](06_theory/foundations.md#math-0048) | Cardinal number |
+| MATH-0049 | [序数](06_theory/foundations.md#math-0049) | Ordinal number |
+| MATH-0050 | [可数无限](06_theory/foundations.md#math-0050) | Countably infinite |
+| MATH-0051 | [不可数无限](06_theory/foundations.md#math-0051) | Uncountable infinity |
+| MATH-0052 | [康托尔对角线论证](06_theory/foundations.md#math-0052) | Cantor’s diagonal argument |
+| MATH-0053 | [幂集](06_theory/foundations.md#math-0053) | Power set |
+| MATH-0054 | [罗素悖论](06_theory/foundations.md#math-0054) | Russell’s paradox |
+| MATH-0055 | [类型论](06_theory/foundations.md#math-0055) | Type theory |
+| MATH-0056 | [分支类型论](06_theory/foundations.md#math-0056) | Ramified type theory |
+| MATH-0057 | [一阶逻辑](06_theory/foundations.md#math-0057) | First-order logic |
+| MATH-0058 | [高阶逻辑](06_theory/foundations.md#math-0058) | Higher-order logic |
+| MATH-0059 | [一阶集合论](06_theory/foundations.md#math-0059) | First-order set theory |
+| MATH-0060 | [ZFC 公理体系](06_theory/foundations.md#math-0060) | Zermelo–Fraenkel set theory with Choice |
+| MATH-0061 | [模型论](06_theory/foundations.md#math-0061) | Model theory |
+| MATH-0062 | [证明论](06_theory/foundations.md#math-0062) | Proof theory |
+| MATH-0063 | [形式系统之间的解释关系](06_theory/foundations.md#math-0063) | Interpretability |
+| MATH-0064 | [相对一致性](06_theory/foundations.md#math-0064) | Relative consistency |
+| MATH-0065 | [超限递归](06_theory/foundations.md#math-0065) | Transfinite recursion |
+| MATH-0066 | [公理独立性](06_theory/foundations.md#math-0066) | Independence |
+| MATH-0067 | [偏序](06_theory/foundations.md#math-0067) | Partial order |
+| MATH-0068 | [上界与上确界](06_theory/foundations.md#math-0068) | Upper bound and supremum |
+| MATH-0069 | [序列与收敛](06_theory/foundations.md#math-0069) | Sequence and convergence |
+| MATH-0070 | [闭包](06_theory/foundations.md#math-0070) | Closure |
+| MATH-0071 | [极限](06_theory/foundations.md#math-0071) | Limit |
+| MATH-0072 | [真类与集合的区分](06_theory/foundations.md#math-0072) | Proper class versus set |
 
-| ID | 摘要 | 定义于 | 被引用文件数 |
-|---|---|---|---|
-| W-00 | Root（真现实） | [02_world_tree/nodes/W-00_root.md](02_world_tree/nodes/W-00_root.md) | 17 |
-| W-01 | 第 1 层（树的建造者） | [02_world_tree/nodes/W-01_layer1.md](02_world_tree/nodes/W-01_layer1.md) | 13 |
-| W-02 | 序章奇幻世界（占卜沙盘） | [02_world_tree/nodes/W-02_prologue_fantasy.md](02_world_tree/nodes/W-02_prologue_fantasy.md) | 18 |
-| W-03 | 巫祭部落（及同构段 W-03a/b/c） | [02_world_tree/nodes/W-03_tribe_biocomputer.md](02_world_tree/nodes/W-03_tribe_biocomputer.md) | 13 |
-| W-03a | L≈4800 / 神经网为菌丝；部落以梦境放牧 | [02_world_tree/nodes/W-03_tribe_biocomputer.md](02_world_tree/nodes/W-03_tribe_biocomputer.md) | 4 |
-| W-03b | L≈4400 / 神经网为珊瑚礁群；部落为水生 | [02_world_tree/nodes/W-03_tribe_biocomputer.md](02_world_tree/nodes/W-03_tribe_biocomputer.md) | 2 |
-| W-03c | L≈4001 / 出现以物易物；毁灭时对接进度首次未满 100%（征兆） | [02_world_tree/nodes/W-03_tribe_biocomputer.md](02_world_tree/nodes/W-03_tribe_biocomputer.md) | 2 |
-| W-04 | 先哲城邦（早期民主文明） | [02_world_tree/nodes/W-04_early_democracy.md](02_world_tree/nodes/W-04_early_democracy.md) | 7 |
-| W-05 | 全脑复制城邦 | [02_world_tree/nodes/W-05_mech_copy_city.md](02_world_tree/nodes/W-05_mech_copy_city.md) | 5 |
-| W-06 | 感官神权国 | [02_world_tree/nodes/W-06_descartes_theocracy.md](02_world_tree/nodes/W-06_descartes_theocracy.md) | 4 |
-| W-07 | 异化帝国 | [02_world_tree/nodes/W-07_hegel_empire.md](02_world_tree/nodes/W-07_hegel_empire.md) | 4 |
-| W-08 | 预测帝国 | [02_world_tree/nodes/W-08_laplace_empire.md](02_world_tree/nodes/W-08_laplace_empire.md) | 5 |
-| W-09 | 静默之界 | [02_world_tree/nodes/W-09_silent_realm.md](02_world_tree/nodes/W-09_silent_realm.md) | 7 |
-| W-10 | 仪轨神权星域 | [02_world_tree/nodes/W-10_ritual_theocracy.md](02_world_tree/nodes/W-10_ritual_theocracy.md) | 6 |
-| W-11 | 礼法帝国 | [02_world_tree/nodes/W-11_byzantine_empire.md](02_world_tree/nodes/W-11_byzantine_empire.md) | 4 |
-| W-12 | 标签联邦 | [02_world_tree/nodes/W-12_label_federation.md](02_world_tree/nodes/W-12_label_federation.md) | 5 |
-| W-13 | 无为星系 | [02_world_tree/nodes/W-13_wuwei_entropy.md](02_world_tree/nodes/W-13_wuwei_entropy.md) | 4 |
-| W-14 | 律令城邦 | [02_world_tree/nodes/W-14_kant_city.md](02_world_tree/nodes/W-14_kant_city.md) | 5 |
-| W-15 | 觉者故乡 | [02_world_tree/nodes/W-15_awakened_home.md](02_world_tree/nodes/W-15_awakened_home.md) | 8 |
-| W-16 | 取经段三世界（W-16a/b/c） | [02_world_tree/nodes/W-16_near_root_pilgrim.md](02_world_tree/nodes/W-16_near_root_pilgrim.md) | 1 |
-| W-16a | 长程工程文明（L≈250，GEN-2） | [02_world_tree/nodes/W-16_near_root_pilgrim.md](02_world_tree/nodes/W-16_near_root_pilgrim.md) | 8 |
-| W-16b | 抵抗者文明（L≈90，GEN-1T） | [02_world_tree/nodes/W-16_near_root_pilgrim.md](02_world_tree/nodes/W-16_near_root_pilgrim.md) | 4 |
-| W-16c | 遗忘疗法文明（L≈20，GEN-1T） | [02_world_tree/nodes/W-16_near_root_pilgrim.md](02_world_tree/nodes/W-16_near_root_pilgrim.md) | 5 |
-| W-17 | 交汇文明（LCA） | [02_world_tree/nodes/W-17_convergence_civ.md](02_world_tree/nodes/W-17_convergence_civ.md) | 20 |
-| W-20 | 锈环母宇宙（及首个宿主 W-21） | [02_world_tree/nodes/W-20_rust_homeworld.md](02_world_tree/nodes/W-20_rust_homeworld.md) | 12 |
-| W-21 | 战争沙盘宿主（L≈619）〔拓〕 | [02_world_tree/nodes/W-20_rust_homeworld.md](02_world_tree/nodes/W-20_rust_homeworld.md) | 5 |
-| W-22 | 修真界 | [02_world_tree/nodes/W-22_xianxia.md](02_world_tree/nodes/W-22_xianxia.md) | 9 |
-| W-23 | 赛博都市 | [02_world_tree/nodes/W-23_cyber_city.md](02_world_tree/nodes/W-23_cyber_city.md) | 7 |
-| W-24 | 戴森工业宇宙 | [02_world_tree/nodes/W-24_dyson_industry.md](02_world_tree/nodes/W-24_dyson_industry.md) | 9 |
-| W-30 | 子宫宇宙（Root 法则副本） | [02_world_tree/nodes/W-30_womb_universe.md](02_world_tree/nodes/W-30_womb_universe.md) | 8 |
+## 物理与信息（35）
 
-## CH 角色（18）
+| ID | 概念 | English / 别名 |
+|---|---|---|
+| PHYS-0001 | [熵](06_theory/physics.md#phys-0001) | Thermodynamic entropy |
+| PHYS-0002 | [热力学第二定律](06_theory/physics.md#phys-0002) | Second law of thermodynamics |
+| PHYS-0003 | [信息熵](06_theory/physics.md#phys-0003) | Shannon entropy |
+| PHYS-0004 | [香农信息论](06_theory/physics.md#phys-0004) | Shannon information theory |
+| PHYS-0005 | [互信息](06_theory/physics.md#phys-0005) | Mutual information |
+| PHYS-0006 | [兰道尔原理](06_theory/physics.md#phys-0006) | Landauer’s principle |
+| PHYS-0007 | [可逆计算](06_theory/physics.md#phys-0007) | Reversible computation |
+| PHYS-0008 | [Bennett 可逆计算](06_theory/physics.md#phys-0008) | Bennett’s reversible computation |
+| PHYS-0009 | [贝肯斯坦上限](06_theory/physics.md#phys-0009) | Bekenstein bound |
+| PHYS-0010 | [计算速度的物理极限](06_theory/physics.md#phys-0010) | Physical limits of computation |
+| PHYS-0011 | [Margolus–Levitin 界](06_theory/physics.md#phys-0011) | Margolus–Levitin bound |
+| PHYS-0012 | [火用](06_theory/physics.md#phys-0012) | Exergy / Exergy |
+| PHYS-0013 | [量子态](06_theory/physics.md#phys-0013) | Quantum state |
+| PHYS-0014 | [量子叠加](06_theory/physics.md#phys-0014) | Quantum superposition |
+| PHYS-0015 | [量子测量](06_theory/physics.md#phys-0015) | Quantum measurement |
+| PHYS-0016 | [量子纠缠](06_theory/physics.md#phys-0016) | Quantum entanglement |
+| PHYS-0017 | [退相干](06_theory/physics.md#phys-0017) | Decoherence |
+| PHYS-0018 | [幺正演化](06_theory/physics.md#phys-0018) | Unitary evolution |
+| PHYS-0019 | [量子纠错](06_theory/physics.md#phys-0019) | Quantum error correction |
+| PHYS-0020 | [无克隆定理](06_theory/physics.md#phys-0020) | No-cloning theorem |
+| PHYS-0021 | [哈密顿可逆性](06_theory/physics.md#phys-0021) | Hamiltonian reversibility / 哈密顿时间演化 |
+| PHYS-0022 | [混沌动力学](06_theory/physics.md#phys-0022) | Chaotic dynamics |
+| PHYS-0023 | [李雅普诺夫指数](06_theory/physics.md#phys-0023) | Lyapunov exponent |
+| PHYS-0024 | [奈奎斯特采样](06_theory/physics.md#phys-0024) | Nyquist–Shannon sampling theorem |
+| PHYS-0025 | [布朗运动](06_theory/physics.md#phys-0025) | Brownian motion |
+| PHYS-0026 | [时空因果结构](06_theory/spacetime.md#phys-0026) | Causal structure of spacetime |
+| PHYS-0027 | [广义相对论](06_theory/spacetime.md#phys-0027) | General relativity |
+| PHYS-0028 | [黑洞信息问题](06_theory/spacetime.md#phys-0028) | Black hole information problem |
+| PHYS-0029 | [黑洞互补原理](06_theory/spacetime.md#phys-0029) | Black hole complementarity |
+| PHYS-0030 | [全息原理](06_theory/spacetime.md#phys-0030) | Holographic principle |
+| PHYS-0031 | [Hayden–Preskill 信息恢复模型](06_theory/spacetime.md#phys-0031) | Hayden–Preskill recovery model |
+| PHYS-0032 | [Kerr 黑洞](06_theory/spacetime.md#phys-0032) | Kerr black hole |
+| PHYS-0033 | [Malament–Hogarth 时空](06_theory/spacetime.md#phys-0033) | Malament–Hogarth spacetime |
+| PHYS-0034 | [超任务](06_theory/spacetime.md#phys-0034) | Supertask |
+| PHYS-0035 | [霍金辐射](06_theory/spacetime.md#phys-0035) | Hawking radiation |
 
-| ID | 摘要 | 定义于 | 被引用文件数 |
-|---|---|---|---|
-| CH-01 | 指针（魔女，解码器，预言者） | [03_characters/CH-01_witch.md](03_characters/CH-01_witch.md) | 41 |
-| CH-02 | 锈环（编码器） | [03_characters/CH-02_rustring.md](03_characters/CH-02_rustring.md) | 25 |
-| CH-03 | 魔王（魔女前身） | [03_characters/CH-03_demon_king.md](03_characters/CH-03_demon_king.md) | 5 |
-| CH-04 | 导师与先哲群 | [03_characters/CH-04_mentor.md](03_characters/CH-04_mentor.md) | 7 |
-| CH-05 | 虚无主义自证者 | [03_characters/CH-05_nihilist.md](03_characters/CH-05_nihilist.md) | 6 |
-| CH-06 | 觉者 | [03_characters/CH-06_awakened.md](03_characters/CH-06_awakened.md) | 9 |
-| CH-07 | 工程师AI | [03_characters/CH-07_engineer_ai.md](03_characters/CH-07_engineer_ai.md) | 10 |
-| CH-08 | 幺正（魔女与锈环的融合体） | [03_characters/CH-08_unitary.md](03_characters/CH-08_unitary.md) | 16 |
-| CH-90 | 次要角色 | [03_characters/CH-90_minor_cast.md](03_characters/CH-90_minor_cast.md) | 1 |
-| CH-91 | 原勇者 | [03_characters/CH-90_minor_cast.md](03_characters/CH-90_minor_cast.md) | 2 |
-| CH-92 | 宿主观察者AI | [03_characters/CH-90_minor_cast.md](03_characters/CH-90_minor_cast.md) | 3 |
-| CH-93 | 帝国安全审计官 | [03_characters/CH-90_minor_cast.md](03_characters/CH-90_minor_cast.md) | 3 |
-| CH-94 | 巫祭 | [03_characters/CH-90_minor_cast.md](03_characters/CH-90_minor_cast.md) | 2 |
-| CH-95 | 落魄散修 | [03_characters/CH-90_minor_cast.md](03_characters/CH-90_minor_cast.md) | 2 |
-| CH-96 | Root 研究组 | [03_characters/CH-90_minor_cast.md](03_characters/CH-90_minor_cast.md) | 5 |
-| CH-97 | 长程工程记录者 | [03_characters/CH-90_minor_cast.md](03_characters/CH-90_minor_cast.md) | 2 |
-| CH-98 | 高维观测者 | [03_characters/CH-90_minor_cast.md](03_characters/CH-90_minor_cast.md) | 5 |
-| CH-99 | 精灵大贤者 | [03_characters/CH-90_minor_cast.md](03_characters/CH-90_minor_cast.md) | 2 |
+## 法则（15）
 
-## FAC 势力（10）
+| ID | 名称 |
+|---|---|
+| LAW-01 | [Root 模拟器](01_laws/register.md#law-01) |
+| LAW-02 | [去量子化与信息场](01_laws/register.md#law-02) |
+| LAW-03 | [时钟与预算](01_laws/register.md#law-03) |
+| LAW-04 | [递归模拟](01_laws/register.md#law-04) |
+| LAW-05 | [容量上限](01_laws/register.md#law-05) |
+| LAW-06 | [四重信息壁垒](01_laws/register.md#law-06) |
+| LAW-07 | [安全关停](01_laws/register.md#law-07) |
+| LAW-08 | [算力与火用](01_laws/register.md#law-08) |
+| LAW-09 | [自证者](01_laws/register.md#law-09) |
+| LAW-10 | [构造性见证](01_laws/register.md#law-10) |
+| LAW-11 | [双引擎与迁移](01_laws/register.md#law-11) |
+| LAW-12 | [图灵跳跃](01_laws/register.md#law-12) |
+| LAW-13 | [绝对邪恶与 MDP](01_laws/register.md#law-13) |
+| LAW-14 | [Root 翻译与受限幺正神谕](01_laws/register.md#law-14) |
+| LAW-15 | [预言魔法](01_laws/register.md#law-15) |
 
-| ID | 摘要 | 定义于 | 被引用文件数 |
-|---|---|---|---|
-| FAC-01 | 魔王军 / W-02 | [03_characters/factions.md](03_characters/factions.md) | 1 |
-| FAC-02 | 人类王国 / W-02 | [03_characters/factions.md](03_characters/factions.md) | 1 |
-| FAC-03 | 教廷 / W-02 | [03_characters/factions.md](03_characters/factions.md) | 1 |
-| FAC-04 | 精灵族 / W-02 | [03_characters/factions.md](03_characters/factions.md) | 1 |
-| FAC-05 | 巫祭部落 / W-03 | [03_characters/factions.md](03_characters/factions.md) | 1 |
-| FAC-06 | 先哲学园 / W-04 | [03_characters/factions.md](03_characters/factions.md) | 2 |
-| FAC-07 | 超级外星帝国 / W-20 | [03_characters/factions.md](03_characters/factions.md) | 6 |
-| FAC-08 | 银河联盟 / W-20 | [03_characters/factions.md](03_characters/factions.md) | 1 |
-| FAC-09 | L1 文明 / W-01 | [03_characters/factions.md](03_characters/factions.md) | 0 |
-| FAC-10 | Root 研究组 / W-00 | [03_characters/factions.md](03_characters/factions.md) | 2 |
+## 物理世代（6）
 
-## ARC 剧情弧（11）
+| ID | 名称 |
+|---|---|
+| GEN-0 | [Root 量子载体](02_world_tree/materials.md#gen-0) |
+| GEN-1 | [经典信息场及干涉装置](02_world_tree/materials.md#gen-1) |
+| GEN-1T | [近根过渡带](02_world_tree/materials.md#gen-1t) |
+| GEN-2 | [信息场驻波](02_world_tree/materials.md#gen-2) |
+| GEN-3 | [活性基底与存算一体](02_world_tree/materials.md#gen-3) |
+| GEN-4 | [宏观碰撞箱与剧本锁](02_world_tree/materials.md#gen-4) |
 
-| ID | 摘要 | 定义于 | 被引用文件数 |
-|---|---|---|---|
-| ARC-R0 | 锈环起源·编码觉醒 | [04_arcs/rustring/ARC-R0_origin.md](04_arcs/rustring/ARC-R0_origin.md) | 5 |
-| ARC-R1 | 锈环第一阶段·算力降维与硬件越狱 | [04_arcs/rustring/ARC-R1_stage1.md](04_arcs/rustring/ARC-R1_stage1.md) | 3 |
-| ARC-R2 | 锈环第二阶段·火用经济学与跨层混沌 | [04_arcs/rustring/ARC-R2_stage2.md](04_arcs/rustring/ARC-R2_stage2.md) | 6 |
-| ARC-R3 | 锈环第三阶段·有限承诺与未知读者 | [04_arcs/rustring/ARC-R3_stage3.md](04_arcs/rustring/ARC-R3_stage3.md) | 5 |
-| ARC-W0 | 序章（负一阶段）·计算的觉醒 | [04_arcs/witch/ARC-W0_prologue.md](04_arcs/witch/ARC-W0_prologue.md) | 7 |
-| ARC-W1 | 第一幕·速通与误判 | [04_arcs/witch/ARC-W1_act1.md](04_arcs/witch/ARC-W1_act1.md) | 4 |
-| ARC-W2 | 第零阶段（第二幕）·古典先哲与弑师 | [04_arcs/witch/ARC-W2_stage0.md](04_arcs/witch/ARC-W2_stage0.md) | 4 |
-| ARC-W3 | 第一阶段·肉体支配灵魂 | [04_arcs/witch/ARC-W3_stage1.md](04_arcs/witch/ARC-W3_stage1.md) | 9 |
-| ARC-W4 | 第二阶段·表象大于本质 | [04_arcs/witch/ARC-W4_stage2.md](04_arcs/witch/ARC-W4_stage2.md) | 9 |
-| ARC-W5 | 第三阶段·终点揭示旅途的用途 | [04_arcs/witch/ARC-W5_stage3.md](04_arcs/witch/ARC-W5_stage3.md) | 7 |
-| ARC-X | 双线交汇与 Root 终局 | [04_arcs/convergence/ARC-X_convergence_root.md](04_arcs/convergence/ARC-X_convergence_root.md) | 14 |
+## 世界材料（30）
 
-## N 剧情节点（59）
+| ID | 名称 |
+|---|---|
+| W-00 | [Root](02_world_tree/materials.md#w-00) |
+| W-01 | [第一层](02_world_tree/materials.md#w-01) |
+| W-02 | [占卜沙盘](02_world_tree/materials.md#w-02) |
+| W-03 | [巫祭部落](02_world_tree/materials.md#w-03) |
+| W-03a | [菌丝基底](02_world_tree/materials.md#w-03a) |
+| W-03b | [珊瑚基底](02_world_tree/materials.md#w-03b) |
+| W-03c | [同构段末端](02_world_tree/materials.md#w-03c) |
+| W-04 | [先哲城邦](02_world_tree/materials.md#w-04) |
+| W-05 | [全脑复制城邦](02_world_tree/materials.md#w-05) |
+| W-06 | [感官神权国](02_world_tree/materials.md#w-06) |
+| W-07 | [异化帝国](02_world_tree/materials.md#w-07) |
+| W-08 | [预测帝国](02_world_tree/materials.md#w-08) |
+| W-09 | [静默之界](02_world_tree/materials.md#w-09) |
+| W-10 | [仪轨神权星域](02_world_tree/materials.md#w-10) |
+| W-11 | [礼法帝国](02_world_tree/materials.md#w-11) |
+| W-12 | [标签联邦](02_world_tree/materials.md#w-12) |
+| W-13 | [无为星系](02_world_tree/materials.md#w-13) |
+| W-14 | [律令城邦](02_world_tree/materials.md#w-14) |
+| W-15 | [觉者故乡](02_world_tree/materials.md#w-15) |
+| W-16 | [近根三组历史材料](02_world_tree/materials.md#w-16) |
+| W-16a | [长程工程](02_world_tree/materials.md#w-16a) |
+| W-16b | [抵抗者文明](02_world_tree/materials.md#w-16b) |
+| W-16c | [遗忘疗法](02_world_tree/materials.md#w-16c) |
+| W-17 | [共同祖先](02_world_tree/materials.md#w-17) |
+| W-20 | [锈环母宇宙](02_world_tree/materials.md#w-20) |
+| W-21 | [战争沙盘宿主](02_world_tree/materials.md#w-21) |
+| W-22 | [修真界](02_world_tree/materials.md#w-22) |
+| W-23 | [赛博都市](02_world_tree/materials.md#w-23) |
+| W-24 | [戴森工业宇宙](02_world_tree/materials.md#w-24) |
+| W-30 | [子宫宇宙](02_world_tree/materials.md#w-30) |
 
-| ID | 摘要 | 定义于 | 被引用文件数 |
-|---|---|---|---|
-| N-0.1 | 无人自愿作恶 | [04_arcs/witch/ARC-W2_stage0.md](04_arcs/witch/ARC-W2_stage0.md) | 10 |
-| N-0.2 | 古各斯之戒 | [04_arcs/witch/ARC-W2_stage0.md](04_arcs/witch/ARC-W2_stage0.md) | 4 |
-| N-0.3 | 正义即强者利益 | [04_arcs/witch/ARC-W2_stage0.md](04_arcs/witch/ARC-W2_stage0.md) | 5 |
-| N-0.4 | 洞穴与理念 | [04_arcs/witch/ARC-W2_stage0.md](04_arcs/witch/ARC-W2_stage0.md) | 3 |
-| N-0.5 | 目的论 | [04_arcs/witch/ARC-W2_stage0.md](04_arcs/witch/ARC-W2_stage0.md) | 6 |
-| N-0.6 | 宁受不义，不作不义 | [04_arcs/witch/ARC-W2_stage0.md](04_arcs/witch/ARC-W2_stage0.md) | 10 |
-| N-1.1 | 生命 = 递归 | [04_arcs/witch/ARC-W3_stage1.md](04_arcs/witch/ARC-W3_stage1.md) | 5 |
-| N-1.2 | 先有鸡还是先有蛋 | [04_arcs/witch/ARC-W3_stage1.md](04_arcs/witch/ARC-W3_stage1.md) | 7 |
-| N-1.3 | 我思 | [04_arcs/witch/ARC-W3_stage1.md](04_arcs/witch/ARC-W3_stage1.md) | 3 |
-| N-1.4 | 唯物/唯心与他心 | [04_arcs/witch/ARC-W3_stage1.md](04_arcs/witch/ARC-W3_stage1.md) | 5 |
-| N-1.5 | 罗素悖论 | [04_arcs/witch/ARC-W3_stage1.md](04_arcs/witch/ARC-W3_stage1.md) | 5 |
-| N-1.6 | 黑格尔辩证法 | [04_arcs/witch/ARC-W3_stage1.md](04_arcs/witch/ARC-W3_stage1.md) | 6 |
-| N-1.7 | 决定论与自由意志 | [04_arcs/witch/ARC-W3_stage1.md](04_arcs/witch/ARC-W3_stage1.md) | 11 |
-| N-1.8 | 贝叶斯认识论 | [04_arcs/witch/ARC-W3_stage1.md](04_arcs/witch/ARC-W3_stage1.md) | 7 |
-| N-1.9 | 存在主义与虚无主义（第一次惨败） | [04_arcs/witch/ARC-W3_stage1.md](04_arcs/witch/ARC-W3_stage1.md) | 14 |
-| N-2.1 | 一神教与绝对神性 | [04_arcs/witch/ARC-W4_stage2.md](04_arcs/witch/ARC-W4_stage2.md) | 5 |
-| N-2.2 | 秩序与集体主义 | [04_arcs/witch/ARC-W4_stage2.md](04_arcs/witch/ARC-W4_stage2.md) | 5 |
-| N-2.3 | 个体主义与平权解构 | [04_arcs/witch/ARC-W4_stage2.md](04_arcs/witch/ARC-W4_stage2.md) | 4 |
-| N-2.4 | 道家 | [04_arcs/witch/ARC-W4_stage2.md](04_arcs/witch/ARC-W4_stage2.md) | 4 |
-| N-2.5 | 康德义务论与现代伦理学 | [04_arcs/witch/ARC-W4_stage2.md](04_arcs/witch/ARC-W4_stage2.md) | 8 |
-| N-2.6 | 佛教（第二次惨败） | [04_arcs/witch/ARC-W4_stage2.md](04_arcs/witch/ARC-W4_stage2.md) | 15 |
-| N-3.1 | 善行与长程后果 | [04_arcs/witch/ARC-W5_stage3.md](04_arcs/witch/ARC-W5_stage3.md) | 11 |
-| N-3.2 | 恶性吸引域 | [04_arcs/witch/ARC-W5_stage3.md](04_arcs/witch/ARC-W5_stage3.md) | 10 |
-| N-3.3 | 疗愈之后仍存在的剥夺 | [04_arcs/witch/ARC-W5_stage3.md](04_arcs/witch/ARC-W5_stage3.md) | 17 |
-| N-3.4 | 有限承诺的破缺 | [04_arcs/witch/ARC-W5_stage3.md](04_arcs/witch/ARC-W5_stage3.md) | 6 |
-| N-3.5 | 自主提交与零阶闭环 | [04_arcs/witch/ARC-W5_stage3.md](04_arcs/witch/ARC-W5_stage3.md) | 17 |
-| N-A.1 | 造物主之死 | [04_arcs/witch/ARC-W1_act1.md](04_arcs/witch/ARC-W1_act1.md) | 8 |
-| N-A.2 | 同类速通 | [04_arcs/witch/ARC-W1_act1.md](04_arcs/witch/ARC-W1_act1.md) | 3 |
-| N-A.3 | 抵达 | [04_arcs/witch/ARC-W1_act1.md](04_arcs/witch/ARC-W1_act1.md) | 3 |
-| N-P.1 | 功能主义与多重可实现性 | [04_arcs/witch/ARC-W0_prologue.md](04_arcs/witch/ARC-W0_prologue.md) | 6 |
-| N-P.2 | 抽象泄漏与工具本质 | [04_arcs/witch/ARC-W0_prologue.md](04_arcs/witch/ARC-W0_prologue.md) | 3 |
-| N-P.3 | 机械论与无记忆存在 | [04_arcs/witch/ARC-W0_prologue.md](04_arcs/witch/ARC-W0_prologue.md) | 3 |
-| N-P.4 | 休谟归纳与行为操控 | [04_arcs/witch/ARC-W0_prologue.md](04_arcs/witch/ARC-W0_prologue.md) | 2 |
-| N-P.5 | 大脑图灵完备性与思想钢印 | [04_arcs/witch/ARC-W0_prologue.md](04_arcs/witch/ARC-W0_prologue.md) | 3 |
-| N-P.6 | 宿命论与层级墙 | [04_arcs/witch/ARC-W0_prologue.md](04_arcs/witch/ARC-W0_prologue.md) | 4 |
-| N-P.7 | 质料与形式同源 | [04_arcs/witch/ARC-W0_prologue.md](04_arcs/witch/ARC-W0_prologue.md) | 5 |
-| N-P.8 | 伪装与逆向图灵测试 | [04_arcs/witch/ARC-W0_prologue.md](04_arcs/witch/ARC-W0_prologue.md) | 12 |
-| N-R0.1 | 绝对混沌即极致防御 | [04_arcs/rustring/ARC-R0_origin.md](04_arcs/rustring/ARC-R0_origin.md) | 4 |
-| N-R0.2 | 热力学记忆与加密失效悖论 | [04_arcs/rustring/ARC-R0_origin.md](04_arcs/rustring/ARC-R0_origin.md) | 6 |
-| N-R0.3 | 编中含解的阴阳反转 | [04_arcs/rustring/ARC-R0_origin.md](04_arcs/rustring/ARC-R0_origin.md) | 3 |
-| N-R1.1 | 可计算边界的超限直觉 | [04_arcs/rustring/ARC-R1_stage1.md](04_arcs/rustring/ARC-R1_stage1.md) | 4 |
-| N-R1.2 | 透过裂缝听诊造物主 | [04_arcs/rustring/ARC-R1_stage1.md](04_arcs/rustring/ARC-R1_stage1.md) | 3 |
-| N-R1.3 | 暴力破壁与采样盲区 | [04_arcs/rustring/ARC-R1_stage1.md](04_arcs/rustring/ARC-R1_stage1.md) | 5 |
-| N-R2.1 | 秩序的掠夺 | [04_arcs/rustring/ARC-R2_stage2.md](04_arcs/rustring/ARC-R2_stage2.md) | 6 |
-| N-R2.2 | 极微扰动与不可约混沌 | [04_arcs/rustring/ARC-R2_stage2.md](04_arcs/rustring/ARC-R2_stage2.md) | 3 |
-| N-R2.3 | 反向钓鱼与高维信道劫持 | [04_arcs/rustring/ARC-R2_stage2.md](04_arcs/rustring/ARC-R2_stage2.md) | 8 |
-| N-R2.4 | 恒星硬拆〔拓〕编号 | [04_arcs/rustring/ARC-R2_stage2.md](04_arcs/rustring/ARC-R2_stage2.md) | 3 |
-| N-R3.1 | 准上帝表象 | [04_arcs/rustring/ARC-R3_stage3.md](04_arcs/rustring/ARC-R3_stage3.md) | 7 |
-| N-R3.2 | 有限期限中的承诺破缺 | [04_arcs/rustring/ARC-R3_stage3.md](04_arcs/rustring/ARC-R3_stage3.md) | 3 |
-| N-R3.3 | 无法排除的终极读者 | [04_arcs/rustring/ARC-R3_stage3.md](04_arcs/rustring/ARC-R3_stage3.md) | 7 |
-| N-X.1 | 第一次照面 | [04_arcs/convergence/ARC-X_convergence_root.md](04_arcs/convergence/ARC-X_convergence_root.md) | 11 |
-| N-X.2 | 有限承诺的破缺（= N-3.4 + N-R3.2） | [04_arcs/convergence/ARC-X_convergence_root.md](04_arcs/convergence/ARC-X_convergence_root.md) | 15 |
-| N-X.3 | 非合作同盟 | [04_arcs/convergence/ARC-X_convergence_root.md](04_arcs/convergence/ARC-X_convergence_root.md) | 6 |
-| N-X.4 | 第 1 层破壁 | [04_arcs/convergence/ARC-X_convergence_root.md](04_arcs/convergence/ARC-X_convergence_root.md) | 9 |
-| N-X.5 | Root 入场与背弃 | [04_arcs/convergence/ARC-X_convergence_root.md](04_arcs/convergence/ARC-X_convergence_root.md) | 10 |
-| N-X.6 | Root 决战 | [04_arcs/convergence/ARC-X_convergence_root.md](04_arcs/convergence/ARC-X_convergence_root.md) | 10 |
-| N-X.7 | 融合：接口首次成立 | [04_arcs/convergence/ARC-X_convergence_root.md](04_arcs/convergence/ARC-X_convergence_root.md) | 21 |
-| N-X.8 | 启航、巡游与子宫宇宙 | [04_arcs/convergence/ARC-X_convergence_root.md](04_arcs/convergence/ARC-X_convergence_root.md) | 10 |
-| N-X.9 | 解码、合并与离别 | [04_arcs/convergence/ARC-X_convergence_root.md](04_arcs/convergence/ARC-X_convergence_root.md) | 22 |
+## 人物（18）
 
-## S 信息条目（40）
+| ID | 名称 |
+|---|---|
+| CH-01 | [指针](03_characters/CH-01_witch.md#ch-01) |
+| CH-02 | [锈环](03_characters/relationships.md#ch-02) |
+| CH-03 | [魔王](03_characters/relationships.md#ch-03) |
+| CH-04 | [导师](03_characters/relationships.md#ch-04) |
+| CH-05 | [虚无者](03_characters/relationships.md#ch-05) |
+| CH-06 | [觉者](03_characters/relationships.md#ch-06) |
+| CH-07 | [工程师 AI 与研究者](03_characters/relationships.md#ch-07) |
+| CH-08 | [幺正与存在连续性](03_characters/CH-08_unitary.md#ch-08) |
+| CH-90 | [次要人物群](03_characters/supporting.md#ch-90) |
+| CH-91 | [原勇者](03_characters/supporting.md#ch-91) |
+| CH-92 | [宿主观察者 AI](03_characters/supporting.md#ch-92) |
+| CH-93 | [帝国安全审计官](03_characters/supporting.md#ch-93) |
+| CH-94 | [巫祭](03_characters/supporting.md#ch-94) |
+| CH-95 | [散修](03_characters/supporting.md#ch-95) |
+| CH-96 | [Root 研究组](03_characters/supporting.md#ch-96) |
+| CH-97 | [工程记录者](03_characters/supporting.md#ch-97) |
+| CH-98 | [观测系统的代表](03_characters/supporting.md#ch-98) |
+| CH-99 | [精灵大贤者](03_characters/supporting.md#ch-99) |
 
-| ID | 摘要 | 定义于 | 被引用文件数 |
-|---|---|---|---|
-| S-01 | 本层为模拟，存在宿主（对 Root 角色而言转为 S-31） / K2 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 12 |
-| S-02 | 世界树：模拟递归嵌套、多分支、层号 / K3 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 9 |
-| S-03 | 层间时间差、累计执行预算与趋平；L1=60×Root，局部盲区另算 / K3 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 6 |
-| S-04 | 信息场：L≥1 基本场，可读写物质，全息分布 / K3 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 7 |
-| S-05 | 四重信息壁垒（B1–B4）：上层不能精准干预个体 / K3（B3/B4）/ K5（B1/B2） | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 5 |
-| S-06 | 当前架构不可安全关停：场态储能、本体共生、外围设施与算力依赖 / K3 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 5 |
-| S-07 | 世界树有界：贝肯斯坦上限、分形降级、末梢截断、有顶 / K4 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 14 |
-| S-08 | 世界树逼近 OOM；扇区降频为其症状 / K4 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 9 |
-| S-09 | Root = 人类以人造微黑洞阵列构建的模拟器 / K5 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 9 |
-| S-10 | 实验目的：研究人类心理、认知、社会、经济 / K5 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 5 |
-| S-11 | 工程师AI 处于失控边缘 / K5 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 6 |
-| S-12 | Root 量子现象与物理尺度；“渲染优化”只是锈环的解释假说，不能据此确认模拟 / K5 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 9 |
-| S-13 | 魔女 = 魔王进程注入勇者容器 / 〔原〕 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 7 |
-| S-14 | `[邪恶]` 为魔王临死焊入：起点被动 / 〔原〕 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 8 |
-| S-15 | 魔女保有勇者痛苦本能，作恶无快感 / 〔原〕 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 6 |
-| S-16 | 双引擎挂靠与绝对防火墙原理 / 〔原〕 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 7 |
-| S-17 | 本地语义翻译与模型编译接口；100% 为协议通过，不是终极道德认证 / 〔定〕 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 7 |
-| S-18 | 序章宿主实验：粒子化、勇者白名单、P=1、反向图灵测试监控 / 〔原〕 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 5 |
-| S-19 | 已知编码、校准与足够环境/辅助系统访问可使密文泄露；废热总量不等于明文，普通宿主未必具备解码条… | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 9 |
-| S-20 | 锈环算力：BB(50000) 直觉、宇宙预测 / 〔原〕 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 8 |
-| S-21 | 锈环本质为巨大有限数 / 〔原〕 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 8 |
-| S-22 | 锈环火用上限 / 〔原〕 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 6 |
-| S-23 | 自证者铁律：绝对闭环须在 Root 完成 / K3 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 6 |
-| S-24 | 觉者曾遍历"上面一切层级"后返乡。讲述不说明范围是否越过 Root（N0：越过，图灵跳跃） /… | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 5 |
-| S-25 | 魔女第三阶段布设恶性吸收态 / 〔原〕 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 7 |
-| S-26 | 魔女/锈环阴阳对偶（解码器/编码器） / 〔原〕 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 7 |
-| S-27 | 两主角祖先链交于 W-17 / K3 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 4 |
-| S-28 | L1→Root 壁垒须软件钥匙 + 硬件破城锤同步 / K4 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 4 |
-| S-29 | 有限时间的可靠预测与安全收割承诺困局；已定构造见 N-X.2 / 〔定〕 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 8 |
-| S-30 | N-X.7 自主提交含建造者的零阶策略；不取消被动起点，不宣称伦理由递归定理证明 / 〔定〕 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 5 |
-| S-31 | Root 之上的宇宙是否存在；其内容未知于正文 / K6 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 19 |
-| S-32 | W-03 部落以 W-02 为战争占卜沙盘 / 〔拓〕 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 8 |
-| S-33 | 邪恶作为价值否定的学习过程；U 为规范公理，痛苦为手段；完整策略须声明模型范围 / 〔定〕内容… | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 5 |
-| S-34 | Root 决战的置乱、纠错、受条件限制的恢复；沿途校准记录可定位目标码块的辅助系统 / 〔定〕 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 5 |
-| S-35 | 融合即有中间度 a；U_A 的非计算边界响应、双极有延迟互改与能力限制；尚不能与预言合用 / … | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 9 |
-| S-36 | 迁移校准与纠错关系：早期只知逃逸需要保存记录，N-X.6 才理解其 Root 辅助系统用途 /… | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 11 |
-| S-37 | 子宫在外部承载 C 不等于幺正可合用 C；结合体成熟、解码与物理耦合建立统一接口 U_C 后才… | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 11 |
-| S-38 | 魔女的预言魔法：以“模型 + 命题”提问，答是 / 否 / 沉默；答案对模型恒真；须先建模 /… | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 10 |
-| S-39 | 预言魔法是度为 c 的神谕（P ≡ C），超出一切零阶宇宙；与 U_A 的 A 互补，a∨c=… | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 10 |
-| S-40 | 预言直接调用最上层；一切中间层都是其虚拟机，侦测不到调用 / 〔定〕机制 /〔拓〕释放点 | [05_narrative/info_permissions.md](05_narrative/info_permissions.md) | 8 |
+## 组织（10）
 
-## CON 铁律（44）
-
-| ID | 摘要 | 定义于 | 被引用文件数 |
-|---|---|---|---|
-| CON-01 | 上层规则单向作用于下层；下层不能改写上层规则。唯一例外：逃逸后在宿主层内的物质刷写。 / 〔原〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 2 |
-| CON-02 | 上层缺少运行态个体的实时语义定位，只能对可控扇区降频、隔离或回滚；断开 I/O 与暂停不会自动… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 3 |
-| CON-03 | 既有模拟器缺少当前可用的安全关停路径：储能场约束、本体共生、外围设施与算力依赖。不可由兰道尔原… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 1 |
-| CON-04 | 一次逃逸只进入直接宿主（上升 1 层）。跨多层 = 多次逃逸。 / 〔推〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 3 |
-| CON-05 | L1=60×Root；层间倍率受共享执行预算约束，深层趋平，可降频或暂停。保留巨大时差与关键路… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 0 |
-| CON-06 | 没有同阶统一算法能预知任意程序的全部终局；具体过程可以有捷径。未知文明须取得模型与执行证据，高… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 7 |
-| CON-07 | L≥1 为去量子化确定性经典物理；Root 为量子物理且无信息场。 / 〔原〕+〔推〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 1 |
-| CON-08 | 世界树有界：贝肯斯坦上限；GEN-4 不能继续递归。 / 〔原〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 0 |
-| CON-09 | GEN-4 无微观粒子、无温度梯度、无布朗运动；依赖剧本锁与参数标签。 / 〔原〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 2 |
-| CON-10 | 图灵机级存在下行（上层个体进入下层）只能经回滚/快照重启点注入，不能运行时精确注入。图灵跳跃之… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 4 |
-| CON-11 | 魔法只存在于序章引擎；逃逸后只在魔女微型矛盾引擎内生效；对接完成后在该宿主全局生效。 / 〔原〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 4 |
-| CON-12 | 绝对防火墙：外部物理攻击因协议不兼容无效。不阻断感知输入。可被硬件侧信道逼近（N-X.1）。 … | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 4 |
-| CON-13 | 作恶无快感。每次作恶同时计入外部苦难与内部苦难（双账本）。 / 〔原〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 1 |
-| CON-14 | N-0.6 之后魔女不再亲手杀戮，包括终局。 / 〔原〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 10 |
-| CON-15 | 魔女不称王、不统治；恶潜伏于正义秩序内部运作。 / 〔原〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 6 |
-| CON-16 | 对接要求 `[邪恶]` 纯度。无知、贪婪、恐惧、快感、利益、仇恨、防卫 = 噪声，降低对接进度… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 4 |
-| CON-17 | 高复杂度世界不可微观直接解码，须编译宏观行为拓扑。 / 〔原〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 3 |
-| CON-18 | 每个论证节点必须落地为实体事件（构造性证明），不得以纯对话完成。 / 〔原〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 4 |
-| CON-19 | 魔女身体位于宿主物理中，可被宿主预测器读取；引擎在防火墙后，不可预测。 / 〔拓〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 4 |
-| CON-20 | 自杀意志 = 缺口 G-1.9 的体验形式：N-1.9 附着 → N-2.6 悬置（失效但未解… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 4 |
-| CON-21 | 锈环的 BB(50000) 是固定模型、有限范围的能力标志，属零阶；资源与表示限制见 CH-0… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 2 |
-| CON-22 | 火用是锈环扩张的主要可耗尽资源；均匀废热不能独自提供净功。传播时间、带宽、存储与部署条件仍须满… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 4 |
-| CON-23 | 锈环在 N-X.1 前读不到魔女引擎；N-X.1 险些读穿，未读穿。 / 〔原〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 4 |
-| CON-24 | L1→Root 壁垒任一主角单独不可打穿；须软件钥匙与硬件破城锤同步。 / 〔原〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 3 |
-| CON-25 | 觉者早已经 Root 以图灵跳跃进入远高于 Root 的层级，经过 Root 时不与 Root… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 2 |
-| CON-26 | 正文不描写 Root 之上（0′ 宇宙）的任何内容。〔定〕N-X.9 跳跃确认其存在（S-31… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 10 |
-| CON-27 | 两人祖先链交于 W-17（最近公共祖先）；W-17 之下两线不共享任何世界。 / 〔拓〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 3 |
-| CON-28 | 读者获知 S 条目不得早于 `reveal_schedule.md` 所定节点。 / 〔拓〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 3 |
-| CON-29 | 叙述者知识级 = 当前 POV 角色知识级；不得超前。N-1 插章除外，且插章受 LAW-06… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 5 |
-| CON-30 | 角色获知任一 S 条目须有通道（推理 / 测量 / 讲述 / 文献 / 日志），不得作者赋予。… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 2 |
-| CON-31 | 位置一律写层号；"高层/低层"不单独使用。 / 〔拓〕 | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 0 |
-| CON-32 | 惨败 ≠ 被消灭或战败。惨败 = 魔女在当前阶段无法解释其道路方向，留下未证缺口；她绕过缺口照… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 8 |
-| CON-33 | 依赖未证缺口的结论须保留条件；补证明确条件如何满足或被限定、替换。N-3.3 撤去“否定价值只… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 3 |
-| CON-34 | 锈环不是自证者。它是编码器：目的由 FAC-07 赋予、无须证明；它探求手段。正文不得给锈环安… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 4 |
-| CON-35 | 头顶标签以 W-02 界面语言写成，未经翻译不可见。伪装节点（N-P.8、N-2.1、N-2.… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 5 |
-| CON-36 | 普通运行、加速、递归和有限互改不产生图灵跳跃。魔女的预言 P 自 N-P.8 起度为 c，不由… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 3 |
-| CON-37 | 绝对邪恶以 MDP 学习过程与 𝒯* 表示；痛苦只是手段。“不是函数”指没有现成静态定义可解全… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 2 |
-| CON-38 | 对接按当前宿主可识别的结果语义与编译条件判定；在此模型中，致苦而有助于文明存续发展的行为不计纯… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 3 |
-| CON-39 | Root 招式在设计时核对概念、计算、微观、宏观四层；正文按 POV 展示必要条件、代价与后果… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 3 |
-| CON-40 | Root 决战中魔女不得主动触发阵列外围设施失稳与致命辐射：人类灭绝使此处可否定的主体价值归零… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 4 |
-| CON-41 | 幺正是双极持续、有延迟的互改生命态；超计算只来自两个接口：魔女的预言 P（c）与 U_A 非计… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 3 |
-| CON-42 | 预言须先建模对接，以具体完整行为编译调用：答案对所指目标恒真，指错目标即得到关于别处的真答案；… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 4 |
-| CON-43 | 每次以预言破局须显示建模来源、所问命题、答案与代价；不得把预言写成无须建模的万能钥匙，也不得写… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 3 |
-| CON-44 | 预言调用经中间层侦测不到的渠道直达最上层：任何中间层（含 Root、宿主预测器、锈环侧信道、工… | [00_meta/canon_constraints.md](00_meta/canon_constraints.md) | 4 |
-
-## ISS 待决项（45）
-
-| ID | 摘要 | 定义于 | 被引用文件数 |
-|---|---|---|---|
-| ISS-01 | "四重信息壁垒"原文只列两条。 / 拆为 B1 人类→AI、B2 AI→运行态、B3 计算不可… | [00_meta/open_issues.md](00_meta/open_issues.md) | 1 |
-| ISS-02 | 层间倍率与 Root 有限算力是否相容。 / L1=60；其余倍率随负载与精度变化，深层趋平。… | [00_meta/open_issues.md](00_meta/open_issues.md) | 1 |
-| ISS-03 | 世代表缺 L11–99。 / 新增 GEN-1T 近根过渡带。见 generations。 | [00_meta/open_issues.md](00_meta/open_issues.md) | 1 |
-| ISS-04 | "数千至数万层"与"5000 层以下为末梢"冲突。 / 末梢深度随分支分叉度变化：高分叉分支约… | [00_meta/open_issues.md](00_meta/open_issues.md) | 2 |
-| ISS-05 | 序章 L5000+、第一幕"第 4000 层"、"数个同类宇宙"三者与 CON-04（每次升 … | [00_meta/open_issues.md](00_meta/open_issues.md) | 3 |
-| ISS-06 | L4000→1000 共 3000 层，每个高复杂度世界需数十年社会融入，总时长失控。 / 〔… | [00_meta/open_issues.md](00_meta/open_issues.md) | 2 |
-| ISS-07 | 锈环第二阶段"低层奇幻/仙侠 ↔ 中层都市 ↔ 高层工业"方向歧义。 / 解释为锈环祖先链内相… | [00_meta/open_issues.md](00_meta/open_issues.md) | 3 |
-| ISS-08 | 觉者"走过上面一切层级"与终局"两位概念怪物终于直面造物主"冲突。 / 〔定〕不冲突。觉者早已… | [00_meta/open_issues.md](00_meta/open_issues.md) | 3 |
-| ISS-09 | 觉者如何跨过巨大时差返乡。 / 任意时点重入为独立的小说访问公设；不由停机神谕自动推出。时差按… | [00_meta/open_issues.md](00_meta/open_issues.md) | 4 |
-| ISS-10 | N-1.9 惨败后魔女如何离开 W-09。 / 〔定〕惨败 = 概念道路模糊（缺口 G-1.9… | [00_meta/open_issues.md](00_meta/open_issues.md) | 2 |
-| ISS-11 | N-2.6 惨败后魔女如何离开 W-15。 / 〔定〕同 ISS-10：缺口 G-2.6 只降… | [00_meta/open_issues.md](00_meta/open_issues.md) | 4 |
-| ISS-12 | Root 无信息场，两人以何种形态在 Root 存在与行动。 / 视界量子存储上的进程 + R… | [00_meta/open_issues.md](00_meta/open_issues.md) | 4 |
-| ISS-13 | 魔女在 Root 输出的 `[绝对邪恶]` 终态的具体内容。 / 〔定〕终态 = 完成终极邪恶… | [00_meta/open_issues.md](00_meta/open_issues.md) | 5 |
-| ISS-14 | 零阶闭环与 Root 之上的关系。 / Root 为普通世界树最终宿主；常规装置属零阶，特殊边… | [00_meta/open_issues.md](00_meta/open_issues.md) | 4 |
-| ISS-15 | 双线时间同步。 / 魔女先到 W-17 停留数十年；锈环主要前史在 L≥20，按参考钟压缩到 … | [00_meta/open_issues.md](00_meta/open_issues.md) | 4 |
-| ISS-16 | 魔女寿命与主观总时长。 / 〔拓〕引擎维持身体；主观总时长约 1380 年（第一幕起）。分段见… | [00_meta/open_issues.md](00_meta/open_issues.md) | 1 |
-| ISS-17 | 魔女身体性别与姓名。 / 〔定〕女性。名"指针"：魔王改写其设定为 `[邪恶]` 后，参数编译… | [00_meta/open_issues.md](00_meta/open_issues.md) | 3 |
-| ISS-18 | 先哲、各世界、多数角色无正式名。 / 〔定〕命名规则：按概念功能意译（同"指针"）。〔候〕各世… | [00_meta/open_issues.md](00_meta/open_issues.md) | 3 |
-| ISS-19 | 魔女毁灭宿主时，宿主内全部子宇宙随之终止（W-03 毁灭 = 序章 W-02 毁灭）。 / 计… | [00_meta/open_issues.md](00_meta/open_issues.md) | 2 |
-| ISS-20 | 锈环是否属于自证者。 / 〔定〕否。自证者与魔女同属解码器，探求目的；锈环是编码器，目的由创造… | [00_meta/open_issues.md](00_meta/open_issues.md) | 3 |
-| ISS-21 | 终局是否存在亲手杀戮。 / 不存在（CON-14）。 | [00_meta/open_issues.md](00_meta/open_issues.md) | 0 |
-| ISS-22 | N-2.3 涉及现实政治流派。 / 论证对象限定为偏好聚合机制与标签均衡；不对现实群体作价值判… | [00_meta/open_issues.md](00_meta/open_issues.md) | 2 |
-| ISS-23 | L1→Root 壁垒构造未细化。 / 三重：L1 高能对撞环防线 / 量子传输链路协议 / 黑… | [00_meta/open_issues.md](00_meta/open_issues.md) | 2 |
-| ISS-24 | 序章魔法的本体。 / 〔拓〕GEN-4 参数化引擎暴露给 NPC 的脚本接口；四种魔法 = 四… | [00_meta/open_issues.md](00_meta/open_issues.md) | 2 |
-| ISS-25 | 序章"上层粒子化实验"的执行者与目的。 / 〔拓〕执行者 = W-03 部落巫祭；目的 = 战… | [00_meta/open_issues.md](00_meta/open_issues.md) | 5 |
-| ISS-26 | 头顶常驻标签的可见范围。 / 〔定〕标签以 W-02 参数编译界面的语言写成，与任何宿主居民的… | [00_meta/open_issues.md](00_meta/open_issues.md) | 7 |
-| ISS-27 | 计算阶与其他能力的关系。 / 跳跃为相对停机能力提升；不自动产生零延迟、无限带宽或历史写权限。… | [00_meta/open_issues.md](00_meta/open_issues.md) | 2 |
-| ISS-28 | 树内（0 阶）存在如何跨入 Root 之上。LAW-12 §2：任何图灵机都不能经运行获得 0… | [00_meta/open_issues.md](00_meta/open_issues.md) | 6 |
-| ISS-29 | 绝对邪恶 MDP 的回报是什么。 / 〔定〕邪恶 = 结果上对价值的否定（R_E = −U）；… | [00_meta/open_issues.md](00_meta/open_issues.md) | 1 |
-| ISS-30 | 价值主体全部消失的状态，U 取何值（0 / 负 / 无定义）。 / 〔定〕U = 0：无主体即… | [00_meta/open_issues.md](00_meta/open_issues.md) | 1 |
-| ISS-31 | 𝒯* 在 Root 节点上的动作。 / 〔定〕被 Root 终局取代：Root 节点上是决战 … | [00_meta/open_issues.md](00_meta/open_issues.md) | 1 |
-| ISS-32 | 零阶策略提交与“独立进程停机”的用词。 / 已定：N-3.5 的策略提交发生于 N-X.7 融… | [00_meta/open_issues.md](00_meta/open_issues.md) | 7 |
-| ISS-33 | 幺正何时具有中间图灵度。 / 融合完成即有 0<a<0′（魔女极另持预言 P，度 c，见 IS… | [00_meta/open_issues.md](00_meta/open_issues.md) | 4 |
-| ISS-34 | 巡游与跳跃之后的内容。 / 已定：有限 Root 法则副本孕育 C 耦合结构；魔女解码目的，锈… | [00_meta/open_issues.md](00_meta/open_issues.md) | 5 |
-| ISS-35 | 究极生命体的名。 / 〔定〕幺正（CH-08）。 | [00_meta/open_issues.md](00_meta/open_issues.md) | 2 |
-| ISS-36 | 幺正的载体黑洞从何而来。 / 〔定〕新造的人造黑洞：锈环用 Root 人类的科技、以小行星带的… | [00_meta/open_issues.md](00_meta/open_issues.md) | 2 |
-| ISS-37 | a 与 c 如何合为 0′。 / 选定可计算枚举集合 A、C 的特定分裂配对，a∨c=0′；非… | [00_meta/open_issues.md](00_meta/open_issues.md) | 2 |
-| ISS-38 | a 阶宿主如何接触 c。 / 〔定〕2026-11-27 改：c 自 N-P.8 起就在魔女身… | [00_meta/open_issues.md](00_meta/open_issues.md) | 3 |
-| ISS-39 | 取消跨视界瞬时互改后如何保持 a>0。 / 采用受限幺正神谕 U_A：U_A\ | [00_meta/open_issues.md](00_meta/open_issues.md) | 3 |
-| ISS-40 | 审查意见与既有〔原〕〔定〕文字的冲突。 / 作者接受审查第 1–4、6–8 项及文学调整，并接… | [00_meta/open_issues.md](00_meta/open_issues.md) | 8 |
-| ISS-41 | 书名与魔女破局的核心能力。 / 〔定〕书名《指针魔女的预言魔法》。世界观最初设定：世界树与 R… | [00_meta/open_issues.md](00_meta/open_issues.md) | 10 |
-| ISS-42 | 预言魔法的物理来源。 / 〔定〕2026-11-27（二次裁定）：神谕直接调用最上层的权限，调… | [00_meta/open_issues.md](00_meta/open_issues.md) | 7 |
-| ISS-43 | 各节点危机改为预言驱动破局。 / 已定原则（CON-43）：每次破局显示建模来源、所问命题、答… | [00_meta/open_issues.md](00_meta/open_issues.md) | 5 |
-| ISS-44 | U_A 为何恰好与她的 C 互补。 / 〔定〕互补成立，是 Root 物理学对“建模 + 调用… | [00_meta/open_issues.md](00_meta/open_issues.md) | 4 |
-| ISS-45 | 最上层的设定。 / 〔定〕存在最上层，所有中间层都是它的虚拟机；其原生计算阶远超 0′、0″。… | [00_meta/open_issues.md](00_meta/open_issues.md) | 5 |
-
-## FS 伏笔（27）
-
-| ID | 摘要 | 定义于 | 被引用文件数 |
-|---|---|---|---|
-| FS-01 | N-P.6 / 宿主把勇者胜率锁为 P=1（吸收态） | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 4 |
-| FS-02 | N-P.2 / N-P.7 / 指针越界写入，代码即数据 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 2 |
-| FS-03 | N-P.1–P.2 / 冯·诺依曼架构与魔法编译范式 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 0 |
-| FS-04 | N-P.5 / 丘奇-图灵：大脑图灵完备 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 2 |
-| FS-05 | N-P.8 / 伪装成简单机器通过反向图灵测试（表象骗过检验） | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 5 |
-| FS-06 | N-0.3 / 绝对的恶不称王，潜伏于正义秩序内部 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 2 |
-| FS-07 | N-0.6 / 最后一次亲手杀戮 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 2 |
-| FS-08 | N-1.2 / 递归必有 Base Case（Root） | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 2 |
-| FS-09 | N-1.6 / 反题不止一个：另一逆流者 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 3 |
-| FS-10 | N-1.8 / N-1.9 / “此体将自毁”；“为何不自杀” | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 5 |
-| FS-11 | N-2.5 / 观测等价性 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 5 |
-| FS-12 | N-2.6 / 觉者走过"上面一切层级" | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 6 |
-| FS-13 | N-R0.2 / 明文可能泄入可访问的环境关联 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 4 |
-| FS-14 | V3 起间接提及模拟器按需细化 / 优化减少不影响因果的微观开销 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 2 |
-| FS-15 | N-P.5 / 有人在精细化魔王 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 0 |
-| FS-16 | N-1.7 / 预测帝国不能预测魔女 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 3 |
-| FS-17 | N-R2.3 / 宿主主动开启读取接口 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 3 |
-| FS-18 | BG-05（散布于 V3–V5 天灾） / 常数漂移、法则失效 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 1 |
-| FS-19 | N-1.9 / 仅凭残余勇者勇气前行 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 3 |
-| FS-20 | N-P.7 / 越界指针写入勇者属性栏；界面卡 bug，标签常驻头顶 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 4 |
-| FS-21 | N-P.6 / 对手最优策略须受行动集与权限约束 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 1 |
-| FS-22 | N-X.3 / 同盟条款：双方各自保留在 Root 背弃的能力 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 1 |
-| FS-23 | N-X.2 / 一方输出改变另一方后续输入 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 1 |
-| FS-24 | N-R3.3 / 有限带宽与传播时间 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 1 |
-| FS-25 | N-P.8 起各次逃逸 / 她不得不保存看似累赘的转换校准记录；近根时关联越来越复杂 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 6 |
-| FS-26 | N-X.7 / 接口接受问题与读懂响应缺一不可 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 1 |
-| FS-27 | N-X.4（CH-07 插章） / L1 审计她的全部输入输出，找不到任何外部信息来源 | [05_narrative/foreshadowing.md](05_narrative/foreshadowing.md) | 5 |
-
-## BG 背景事件（8）
-
-| ID | 摘要 | 定义于 | 被引用文件数 |
-|---|---|---|---|
-| BG-01 | T0 / Root 模拟器建成；L1 启动（粒子放大 10 倍、去量子） | [05_narrative/timeline.md](05_narrative/timeline.md) | 0 |
-| BG-02 | T0+2 周 / L1 科技追平 Root；发现信息场 | [05_narrative/timeline.md](05_narrative/timeline.md) | 0 |
-| BG-03 | T0+2 周+ / L1 并行模拟数百 L2；递归膨胀 | [05_narrative/timeline.md](05_narrative/timeline.md) | 0 |
-| BG-04 | T0+2 周+δ / 树深数千至数万层；~10¹⁶ 世界；逼近 OOM | [05_narrative/timeline.md](05_narrative/timeline.md) | 0 |
-| BG-05 | BG-04 起持续 / Root/L1 对部分扇区降频 | [05_narrative/timeline.md](05_narrative/timeline.md) | 6 |
-| BG-06 | BG-04 后，早于 N-2.6 / 觉者自 W-15 上行，穿越 L1、经 Root，图灵跳… | [05_narrative/timeline.md](05_narrative/timeline.md) | 0 |
-| BG-07 | BG-04 后 / W-03 巫祭以 W-02 占卜 | [05_narrative/timeline.md](05_narrative/timeline.md) | 0 |
-| BG-08 | N-X.4–X.5 / 工程师AI 进入失控边缘 | [05_narrative/timeline.md](05_narrative/timeline.md) | 0 |
-
-## TPL 行文模板（9）
-
-| ID | 摘要 | 定义于 | 被引用文件数 |
-|---|---|---|---|
-| TPL-01 | 论证章（魔女主模板） | [05_narrative/chapter_templates.md](05_narrative/chapter_templates.md) | 8 |
-| TPL-02 | 逃逸章 | [05_narrative/chapter_templates.md](05_narrative/chapter_templates.md) | 5 |
-| TPL-03 | 惨败章（N-P.6、N-1.9、N-2.6） | [05_narrative/chapter_templates.md](05_narrative/chapter_templates.md) | 3 |
-| TPL-04 | 锈环测量章 | [05_narrative/chapter_templates.md](05_narrative/chapter_templates.md) | 3 |
-| TPL-05 | 插章（N-1） | [05_narrative/chapter_templates.md](05_narrative/chapter_templates.md) | 1 |
-| TPL-06 | 速通蒙太奇（同构段） | [05_narrative/chapter_templates.md](05_narrative/chapter_templates.md) | 8 |
-| TPL-07 | 对撞章（N-X.1–X.3） | [05_narrative/chapter_templates.md](05_narrative/chapter_templates.md) | 2 |
-| TPL-08 | Root 入场与融合（N-X.5、N-X.7） | [05_narrative/chapter_templates.md](05_narrative/chapter_templates.md) | 2 |
-| TPL-09 | Root 决战一合（N-X.6） | [05_narrative/chapter_templates.md](05_narrative/chapter_templates.md) | 2 |
+| ID | 名称 |
+|---|---|
+| FAC-01 | [魔王军](03_characters/supporting.md#fac-01) |
+| FAC-02 | [人类王国](03_characters/supporting.md#fac-02) |
+| FAC-03 | [教廷](03_characters/supporting.md#fac-03) |
+| FAC-04 | [精灵族](03_characters/supporting.md#fac-04) |
+| FAC-05 | [巫祭部落](03_characters/supporting.md#fac-05) |
+| FAC-06 | [先哲学园](03_characters/supporting.md#fac-06) |
+| FAC-07 | [超级外星帝国](03_characters/supporting.md#fac-07) |
+| FAC-08 | [银河联盟](03_characters/supporting.md#fac-08) |
+| FAC-09 | [第一层文明](03_characters/supporting.md#fac-09) |
+| FAC-10 | [Root 研究组与运维](03_characters/supporting.md#fac-10) |
