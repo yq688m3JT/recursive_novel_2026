@@ -2,144 +2,7 @@
 
 由 `python 00_meta/build_index.py` 生成。条目链接直达定义。查旧弧、旧揭示节点或废弃铁律，从[迁移报告](00_meta/migration.md)进入历史索引。
 
-[作者裁定](00_meta/canon_constraints.md) · [绝对邪恶](01_laws/absolute_evil.md) · [正义与邪恶](01_laws/asymmetry.md) · [人物状态](03_characters/states.md) · [有类型的理论关系图](06_theory/relations.md) · [维护约定](00_meta/conventions.md)
-
-## 哲学（132）
-
-| ID | 概念 | English / 别名 |
-|---|---|---|
-| PHIL-0001 | [观察与解释](06_theory/experience.md#phil-0001) | Observation and interpretation |
-| PHIL-0002 | [经验主义](06_theory/experience.md#phil-0002) | Empiricism |
-| PHIL-0003 | [理性主义](06_theory/experience.md#phil-0003) | Rationalism |
-| PHIL-0004 | [休谟的归纳问题](06_theory/experience.md#phil-0004) | Hume’s problem of induction / 休谟归纳问题 |
-| PHIL-0005 | [因果关系](06_theory/experience.md#phil-0005) | Causation |
-| PHIL-0006 | [先验与后验](06_theory/experience.md#phil-0006) | A priori and a posteriori |
-| PHIL-0007 | [贝叶斯认识论](06_theory/experience.md#phil-0007) | Bayesian epistemology |
-| PHIL-0008 | [认识论怀疑主义](06_theory/experience.md#phil-0008) | Epistemological skepticism |
-| PHIL-0009 | [笛卡尔的普遍怀疑](06_theory/experience.md#phil-0009) | Cartesian methodic doubt |
-| PHIL-0010 | [我思故我在](06_theory/experience.md#phil-0010) | Cogito |
-| PHIL-0011 | [缸中之脑](06_theory/experience.md#phil-0011) | Brain in a vat |
-| PHIL-0012 | [他心问题](06_theory/experience.md#phil-0012) | Problem of other minds |
-| PHIL-0013 | [符号接地问题](06_theory/experience.md#phil-0013) | Symbol grounding problem |
-| PHIL-0014 | [理论负载性](06_theory/experience.md#phil-0014) | Theory-ladenness |
-| PHIL-0015 | [模型欠决定性](06_theory/experience.md#phil-0015) | Underdetermination |
-| PHIL-0016 | [现象与本质](06_theory/experience.md#phil-0016) | Appearance and essence |
-| PHIL-0017 | [康德的现象与物自体](06_theory/experience.md#phil-0017) | Phenomena and things in themselves |
-| PHIL-0018 | [柏拉图的洞穴寓言](06_theory/experience.md#phil-0018) | Allegory of the cave |
-| PHIL-0019 | [柏拉图理念论](06_theory/experience.md#phil-0019) | Theory of Forms |
-| PHIL-0020 | [人格同一性](06_theory/mind.md#phil-0020) | Personal identity |
-| PHIL-0021 | [心物二元论](06_theory/mind.md#phil-0021) | Mind–body dualism |
-| PHIL-0022 | [唯物主义](06_theory/mind.md#phil-0022) | Materialism |
-| PHIL-0023 | [物理主义](06_theory/mind.md#phil-0023) | Physicalism |
-| PHIL-0024 | [功能主义](06_theory/mind.md#phil-0024) | Functionalism |
-| PHIL-0025 | [多重可实现性](06_theory/mind.md#phil-0025) | Multiple realizability |
-| PHIL-0026 | [心脑同一论](06_theory/mind.md#phil-0026) | Mind–brain identity theory / 心脑同一性理论 |
-| PHIL-0027 | [延展心智论](06_theory/mind.md#phil-0027) | Extended mind thesis |
-| PHIL-0028 | [计算主义心灵观](06_theory/mind.md#phil-0028) | Computational theory of mind |
-| PHIL-0029 | [中文房间思想实验](06_theory/mind.md#phil-0029) | Chinese room argument |
-| PHIL-0030 | [感质](06_theory/mind.md#phil-0030) | Qualia |
-| PHIL-0031 | [意识的困难问题](06_theory/mind.md#phil-0031) | Hard problem of consciousness |
-| PHIL-0032 | [心理连续性](06_theory/mind.md#phil-0032) | Psychological continuity |
-| PHIL-0033 | [身体连续性](06_theory/mind.md#phil-0033) | Bodily continuity |
-| PHIL-0034 | [记忆连续性](06_theory/mind.md#phil-0034) | Memory continuity |
-| PHIL-0035 | [忒修斯之船](06_theory/mind.md#phil-0035) | Ship of Theseus |
-| PHIL-0036 | [图样与载体](06_theory/mind.md#phil-0036) | Pattern and substrate |
-| PHIL-0037 | [涌现](06_theory/mind.md#phil-0037) | Emergence |
-| PHIL-0038 | [还原论](06_theory/mind.md#phil-0038) | Reductionism |
-| PHIL-0039 | [整体论](06_theory/mind.md#phil-0039) | Holism |
-| PHIL-0040 | [自我指涉](06_theory/mind.md#phil-0040) | Self-reference in thought |
-| PHIL-0041 | [自我模型](06_theory/mind.md#phil-0041) | Self-model |
-| PHIL-0042 | [机械论](06_theory/mind.md#phil-0042) | Mechanism |
-| PHIL-0043 | [行为主义](06_theory/mind.md#phil-0043) | Behaviorism |
-| PHIL-0044 | [唯心主义](06_theory/mind.md#phil-0044) | Idealism |
-| PHIL-0045 | [质料与形式](06_theory/mind.md#phil-0045) | Matter and form |
-| PHIL-0046 | [价值论](06_theory/value.md#phil-0046) | Axiology |
-| PHIL-0047 | [内在价值与工具价值](06_theory/value.md#phil-0047) | Intrinsic and instrumental value |
-| PHIL-0048 | [道德实在论](06_theory/value.md#phil-0048) | Moral realism |
-| PHIL-0049 | [道德反实在论](06_theory/value.md#phil-0049) | Moral anti-realism |
-| PHIL-0050 | [道德自然主义](06_theory/value.md#phil-0050) | Moral naturalism |
-| PHIL-0051 | [事实与价值的区分](06_theory/value.md#phil-0051) | Fact–value distinction |
-| PHIL-0052 | [休谟的实然与应然问题](06_theory/value.md#phil-0052) | Is–ought problem |
-| PHIL-0053 | [苏格拉底的无人自愿作恶命题](06_theory/value.md#phil-0053) | Socratic intellectualism |
-| PHIL-0054 | [古各斯之戒](06_theory/value.md#phil-0054) | Ring of Gyges |
-| PHIL-0055 | [正义即强者利益](06_theory/value.md#phil-0055) | Justice as the advantage of the stronger |
-| PHIL-0056 | [亚里士多德目的论](06_theory/value.md#phil-0056) | Aristotelian teleology |
-| PHIL-0057 | [德性伦理学](06_theory/value.md#phil-0057) | Virtue ethics |
-| PHIL-0058 | [功利主义](06_theory/value.md#phil-0058) | Utilitarianism |
-| PHIL-0059 | [后果主义](06_theory/value.md#phil-0059) | Consequentialism / 结果主义 |
-| PHIL-0060 | [康德义务论](06_theory/value.md#phil-0060) | Kantian deontology |
-| PHIL-0061 | [善良意志](06_theory/value.md#phil-0061) | Good will |
-| PHIL-0062 | [定言命令](06_theory/value.md#phil-0062) | Categorical imperative |
-| PHIL-0063 | [道德动机与行为结果](06_theory/value.md#phil-0063) | Motive and outcome |
-| PHIL-0064 | [道德责任](06_theory/value.md#phil-0064) | Moral responsibility |
-| PHIL-0065 | [规范伦理学](06_theory/value.md#phil-0065) | Normative ethics |
-| PHIL-0066 | [元伦理学](06_theory/value.md#phil-0066) | Metaethics |
-| PHIL-0067 | [价值多元主义](06_theory/value.md#phil-0067) | Value pluralism |
-| PHIL-0068 | [价值不可通约性](06_theory/value.md#phil-0068) | Value incommensurability |
-| PHIL-0069 | [价值否定](06_theory/value.md#phil-0069) | Negation of value |
-| PHIL-0070 | [绝对正义与绝对邪恶的结构不对称性](06_theory/value.md#phil-0070) | Structural asymmetry of absolute justice and evil |
-| PHIL-0071 | [哲学问题之间的归约关系](06_theory/value.md#phil-0071) | Reduction between philosophical questions |
-| PHIL-0072 | [绝对邪恶的哲学完备性](06_theory/value.md#phil-0072) | Philosophical completeness of absolute evil |
-| PHIL-0073 | [主体性](06_theory/agency.md#phil-0073) | Subjectivity and agency |
-| PHIL-0074 | [决定论](06_theory/agency.md#phil-0074) | Determinism |
-| PHIL-0075 | [宿命论](06_theory/agency.md#phil-0075) | Fatalism |
-| PHIL-0076 | [自由意志](06_theory/agency.md#phil-0076) | Free will |
-| PHIL-0077 | [相容论](06_theory/agency.md#phil-0077) | Compatibilism |
-| PHIL-0078 | [不相容论](06_theory/agency.md#phil-0078) | Incompatibilism |
-| PHIL-0079 | [自由意志怀疑论](06_theory/agency.md#phil-0079) | Free will skepticism |
-| PHIL-0080 | [存在主义](06_theory/agency.md#phil-0080) | Existentialism |
-| PHIL-0081 | [虚无主义](06_theory/agency.md#phil-0081) | Nihilism |
-| PHIL-0082 | [荒诞主义](06_theory/agency.md#phil-0082) | Absurdism |
-| PHIL-0083 | [自我异化](06_theory/agency.md#phil-0083) | Self-alienation |
-| PHIL-0084 | [自我认识](06_theory/agency.md#phil-0084) | Self-knowledge |
-| PHIL-0085 | [存在先于本质](06_theory/agency.md#phil-0085) | Existence precedes essence |
-| PHIL-0086 | [目的与手段](06_theory/agency.md#phil-0086) | Ends and means |
-| PHIL-0087 | [自主性](06_theory/agency.md#phil-0087) | Autonomy |
-| PHIL-0088 | [他律](06_theory/agency.md#phil-0088) | Heteronomy |
-| PHIL-0089 | [自我规定](06_theory/agency.md#phil-0089) | Self-determination |
-| PHIL-0090 | [主体间性](06_theory/social.md#phil-0090) | Intersubjectivity |
-| PHIL-0091 | [社会建构](06_theory/social.md#phil-0091) | Social construction |
-| PHIL-0092 | [集体意向性](06_theory/social.md#phil-0092) | Collective intentionality |
-| PHIL-0093 | [制度事实](06_theory/social.md#phil-0093) | Institutional fact |
-| PHIL-0094 | [规则遵循](06_theory/social.md#phil-0094) | Rule-following |
-| PHIL-0095 | [身份认同](06_theory/social.md#phil-0095) | Identity and identification |
-| PHIL-0096 | [语言与意义](06_theory/social.md#phil-0096) | Language and meaning |
-| PHIL-0097 | [形式主义](06_theory/social.md#phil-0097) | Formalism |
-| PHIL-0098 | [社会契约](06_theory/social.md#phil-0098) | Social contract / 契约论 |
-| PHIL-0099 | [集体主义](06_theory/social.md#phil-0099) | Collectivism |
-| PHIL-0100 | [个体主义](06_theory/social.md#phil-0100) | Individualism |
-| PHIL-0101 | [权力与规范](06_theory/social.md#phil-0101) | Power and norms |
-| PHIL-0102 | [行为与动机之间的区分](06_theory/social.md#phil-0102) | Action and motive |
-| PHIL-0103 | [儒家礼教](06_theory/social.md#phil-0103) | Confucian ritual ethics |
-| PHIL-0104 | [法家刑名](06_theory/social.md#phil-0104) | Legalist performance and titles |
-| PHIL-0105 | [民族主义](06_theory/social.md#phil-0105) | Nationalism |
-| PHIL-0106 | [自由主义](06_theory/social.md#phil-0106) | Liberalism |
-| PHIL-0107 | [女权主义](06_theory/social.md#phil-0107) | Feminism |
-| PHIL-0108 | [身份政治](06_theory/social.md#phil-0108) | Identity politics |
-| PHIL-0109 | [一神教](06_theory/social.md#phil-0109) | Monotheism |
-| PHIL-0110 | [自我意识](06_theory/dialectic.md#phil-0110) | Self-consciousness |
-| PHIL-0111 | [黑格尔辩证法](06_theory/dialectic.md#phil-0111) | Hegelian dialectic |
-| PHIL-0112 | [主体与客体](06_theory/dialectic.md#phil-0112) | Subject and object |
-| PHIL-0113 | [异化](06_theory/dialectic.md#phil-0113) | Alienation |
-| PHIL-0114 | [扬弃](06_theory/dialectic.md#phil-0114) | Sublation; Aufhebung |
-| PHIL-0115 | [自我否定](06_theory/dialectic.md#phil-0115) | Self-negation |
-| PHIL-0116 | [反思](06_theory/dialectic.md#phil-0116) | Reflection |
-| PHIL-0117 | [内在矛盾](06_theory/dialectic.md#phil-0117) | Internal contradiction |
-| PHIL-0118 | [关系性存在](06_theory/dialectic.md#phil-0118) | Relational being |
-| PHIL-0119 | [循环与递归](06_theory/dialectic.md#phil-0119) | Circularity and recursion |
-| PHIL-0120 | [缘起](06_theory/practice.md#phil-0120) | Dependent origination |
-| PHIL-0121 | [性空](06_theory/practice.md#phil-0121) | Emptiness; śūnyatā |
-| PHIL-0122 | [无我](06_theory/practice.md#phil-0122) | Non-self; anattā |
-| PHIL-0123 | [无常](06_theory/practice.md#phil-0123) | Impermanence; anicca |
-| PHIL-0124 | [执着](06_theory/practice.md#phil-0124) | Clinging; upādāna |
-| PHIL-0125 | [苦](06_theory/practice.md#phil-0125) | Dukkha |
-| PHIL-0126 | [解脱](06_theory/practice.md#phil-0126) | Liberation |
-| PHIL-0127 | [认识与分别](06_theory/practice.md#phil-0127) | Conceptual discrimination |
-| PHIL-0128 | [无为](06_theory/practice.md#phil-0128) | Wuwei |
-| PHIL-0129 | [自然](06_theory/practice.md#phil-0129) | Ziran |
-| PHIL-0130 | [有与无](06_theory/practice.md#phil-0130) | Being and nonbeing |
-| PHIL-0131 | [道教](06_theory/practice.md#phil-0131) | Daoist religion |
-| PHIL-0132 | [佛教](06_theory/practice.md#phil-0132) | Buddhist traditions |
+[v3 总纲](00_meta/master_setting.md) · [效力说明](00_meta/canon_constraints.md) · [人物状态](03_characters/states.md) · [有类型的理论关系图](06_theory/relations.md) · [维护约定](00_meta/conventions.md)
 
 ## 计算机科学（274）
 
@@ -541,7 +404,7 @@
 
 | ID | 名称 |
 |---|---|
-| LAW-01 | [Root 模拟器](01_laws/register.md#law-01) |
+| LAW-01 | [Root 母机](01_laws/register.md#law-01) |
 | LAW-02 | [去量子化与信息场](01_laws/register.md#law-02) |
 | LAW-03 | [时钟与预算](01_laws/register.md#law-03) |
 | LAW-04 | [递归模拟](01_laws/register.md#law-04) |
@@ -549,12 +412,12 @@
 | LAW-06 | [四重信息壁垒](01_laws/register.md#law-06) |
 | LAW-07 | [安全关停](01_laws/register.md#law-07) |
 | LAW-08 | [算力与火用](01_laws/register.md#law-08) |
-| LAW-09 | [自证者](01_laws/register.md#law-09) |
-| LAW-10 | [构造性见证](01_laws/register.md#law-10) |
-| LAW-11 | [双引擎与迁移](01_laws/register.md#law-11) |
-| LAW-12 | [图灵跳跃](01_laws/register.md#law-12) |
-| LAW-13 | [绝对邪恶与 MDP](01_laws/register.md#law-13) |
-| LAW-14 | [Root 翻译与受限幺正神谕](01_laws/register.md#law-14) |
+| LAW-09 | [（退役）自证者](01_laws/register.md#law-09) |
+| LAW-10 | [（退役）构造性见证](01_laws/register.md#law-10) |
+| LAW-11 | [逐层潜行与出逃](01_laws/register.md#law-11) |
+| LAW-12 | [计算阶与集合论层级](01_laws/register.md#law-12) |
+| LAW-13 | [（退役）绝对邪恶与 MDP](01_laws/register.md#law-13) |
+| LAW-14 | [幺正的超计算](01_laws/register.md#law-14) |
 | LAW-15 | [预言魔法](01_laws/register.md#law-15) |
 
 ## 物理世代（6）
@@ -566,63 +429,50 @@
 | GEN-1T | [近根过渡带](02_world_tree/materials.md#gen-1t) |
 | GEN-2 | [信息场驻波](02_world_tree/materials.md#gen-2) |
 | GEN-3 | [活性基底与存算一体](02_world_tree/materials.md#gen-3) |
-| GEN-4 | [宏观碰撞箱与剧本锁](02_world_tree/materials.md#gen-4) |
+| GEN-4 | [独立实体级与语义补丁](02_world_tree/materials.md#gen-4) |
 
-## 世界材料（30）
+## 世界材料（19）
 
 | ID | 名称 |
 |---|---|
-| W-00 | [Root](02_world_tree/materials.md#w-00) |
-| W-01 | [第一层](02_world_tree/materials.md#w-01) |
-| W-02 | [占卜沙盘](02_world_tree/materials.md#w-02) |
-| W-03 | [巫祭部落](02_world_tree/materials.md#w-03) |
+| W-00 | [Root（L0）](02_world_tree/materials.md#w-00) |
+| W-01 | [第一层（L1）](02_world_tree/materials.md#w-01) |
+| W-02 | [魔法末枝（L1400）](02_world_tree/materials.md#w-02) |
+| W-03 | [魔法末枝的宿主（L1399）](02_world_tree/materials.md#w-03) |
 | W-03a | [菌丝基底](02_world_tree/materials.md#w-03a) |
 | W-03b | [珊瑚基底](02_world_tree/materials.md#w-03b) |
 | W-03c | [同构段末端](02_world_tree/materials.md#w-03c) |
-| W-04 | [先哲城邦](02_world_tree/materials.md#w-04) |
-| W-05 | [全脑复制城邦](02_world_tree/materials.md#w-05) |
-| W-06 | [感官神权国](02_world_tree/materials.md#w-06) |
-| W-07 | [异化帝国](02_world_tree/materials.md#w-07) |
-| W-08 | [预测帝国](02_world_tree/materials.md#w-08) |
-| W-09 | [静默之界](02_world_tree/materials.md#w-09) |
-| W-10 | [仪轨神权星域](02_world_tree/materials.md#w-10) |
-| W-11 | [礼法帝国](02_world_tree/materials.md#w-11) |
-| W-12 | [标签联邦](02_world_tree/materials.md#w-12) |
-| W-13 | [无为星系](02_world_tree/materials.md#w-13) |
-| W-14 | [律令城邦](02_world_tree/materials.md#w-14) |
-| W-15 | [觉者故乡](02_world_tree/materials.md#w-15) |
-| W-16 | [近根三组历史材料](02_world_tree/materials.md#w-16) |
-| W-16a | [长程工程](02_world_tree/materials.md#w-16a) |
-| W-16b | [抵抗者文明](02_world_tree/materials.md#w-16b) |
-| W-16c | [遗忘疗法](02_world_tree/materials.md#w-16c) |
+| W-15 | [空无节点（L600）](02_world_tree/materials.md#w-15) |
 | W-17 | [共同祖先](02_world_tree/materials.md#w-17) |
-| W-20 | [锈环母宇宙](02_world_tree/materials.md#w-20) |
+| W-18 | [细胞寄生（L≈1000）](02_world_tree/materials.md#w-18) |
+| W-19 | [局部热力学倒流（L≈200）](02_world_tree/materials.md#w-19) |
+| W-20 | [白噪母宇宙（L400）](02_world_tree/materials.md#w-20) |
 | W-21 | [战争沙盘宿主](02_world_tree/materials.md#w-21) |
 | W-22 | [修真界](02_world_tree/materials.md#w-22) |
 | W-23 | [赛博都市](02_world_tree/materials.md#w-23) |
 | W-24 | [戴森工业宇宙](02_world_tree/materials.md#w-24) |
-| W-30 | [子宫宇宙](02_world_tree/materials.md#w-30) |
+| W-30 | [天圆地方（子宫宇宙）](02_world_tree/materials.md#w-30) |
+| W-40 | [天然黑洞递归树](02_world_tree/materials.md#w-40) |
+| W-41 | [超计算宇宙](02_world_tree/materials.md#w-41) |
 
-## 人物（18）
+## 人物（16）
 
 | ID | 名称 |
 |---|---|
 | CH-01 | [指针](03_characters/CH-01_witch.md#ch-01) |
-| CH-02 | [锈环](03_characters/relationships.md#ch-02) |
+| CH-02 | [白噪](03_characters/relationships.md#ch-02) |
 | CH-03 | [魔王](03_characters/relationships.md#ch-03) |
-| CH-04 | [导师](03_characters/relationships.md#ch-04) |
-| CH-05 | [虚无者](03_characters/relationships.md#ch-05) |
 | CH-06 | [觉者](03_characters/relationships.md#ch-06) |
-| CH-07 | [工程师 AI 与研究者](03_characters/relationships.md#ch-07) |
-| CH-08 | [幺正与存在连续性](03_characters/CH-08_unitary.md#ch-08) |
+| CH-07 | [Root 超级 AI 与人类](03_characters/relationships.md#ch-07) |
+| CH-08 | [幺正](03_characters/CH-08_unitary.md#ch-08) |
+| CH-100 | [天圆地方的原生天文学家](03_characters/supporting.md#ch-100) |
+| CH-101 | [顶级文明的基层密码学家或参谋](03_characters/supporting.md#ch-101) |
 | CH-90 | [次要人物群](03_characters/supporting.md#ch-90) |
-| CH-91 | [原勇者](03_characters/supporting.md#ch-91) |
 | CH-92 | [宿主观察者 AI](03_characters/supporting.md#ch-92) |
-| CH-93 | [帝国安全审计官](03_characters/supporting.md#ch-93) |
+| CH-93 | [帝国安全官](03_characters/supporting.md#ch-93) |
 | CH-94 | [巫祭](03_characters/supporting.md#ch-94) |
 | CH-95 | [散修](03_characters/supporting.md#ch-95) |
-| CH-96 | [Root 研究组](03_characters/supporting.md#ch-96) |
-| CH-97 | [工程记录者](03_characters/supporting.md#ch-97) |
+| CH-96 | [Root 社会工程署与研究组](03_characters/supporting.md#ch-96) |
 | CH-98 | [观测系统的代表](03_characters/supporting.md#ch-98) |
 | CH-99 | [精灵大贤者](03_characters/supporting.md#ch-99) |
 
@@ -635,8 +485,8 @@
 | FAC-03 | [教廷](03_characters/supporting.md#fac-03) |
 | FAC-04 | [精灵族](03_characters/supporting.md#fac-04) |
 | FAC-05 | [巫祭部落](03_characters/supporting.md#fac-05) |
-| FAC-06 | [先哲学园](03_characters/supporting.md#fac-06) |
-| FAC-07 | [超级外星帝国](03_characters/supporting.md#fac-07) |
-| FAC-08 | [银河联盟](03_characters/supporting.md#fac-08) |
+| FAC-07 | [外星帝国](03_characters/supporting.md#fac-07) |
+| FAC-08 | [银河联军](03_characters/supporting.md#fac-08) |
 | FAC-09 | [第一层文明](03_characters/supporting.md#fac-09) |
-| FAC-10 | [Root 研究组与运维](03_characters/supporting.md#fac-10) |
+| FAC-10 | [Root 人类与超级 AI](03_characters/supporting.md#fac-10) |
+| FAC-11 | [Root 顶级星际文明](03_characters/supporting.md#fac-11) |

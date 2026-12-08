@@ -2,7 +2,7 @@
 
 **领域**　计算机科学。词条名称与定义长期保留，是否进入正文可选。下方各组给出词条共享的使用条件、可检验现象、角色解释及作者边界。表中“参照”是阅读或对照关系，演绎与归约另见[理论关系图](relations.md)。
 
-先确定执行者、可变状态、时钟及返回约定。参考 Abelson、Sussman《Structure and Interpretation of Computer Programs》第一、三章。魔女会把人停手视作某分支触发；同一分支命中不交代行动的个人理由。与恶的认识为操作手段，不构成哲学归约。
+先确定执行者、可变状态、时钟及返回约定。参考 Abelson、Sussman《Structure and Interpretation of Computer Programs》第一、三章。魔女会把人停手视作某分支触发；同一分支命中不交代行动的个人理由。
 
 ## 1　函数调用等问题
 

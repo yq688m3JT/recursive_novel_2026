@@ -2,7 +2,7 @@
 
 **领域**　数学与逻辑。词条名称与定义长期保留，是否进入正文可选。下方各组给出词条共享的使用条件、可检验现象、角色解释及作者边界。表中“参照”是阅读或对照关系，演绎与归约另见[理论关系图](relations.md)。
 
-输入取自然数或等价的有效编码。先说明可统一调用的集合及归约，分别核算实际时间、带宽和未知编码。魔女可能把高阶响应看成最高权限；新的度至多使特定原问题可问。绝对邪恶的哲学完备性与这里的困难性仅结构相似。参考 Post《Recursively Enumerable Sets of Positive Integers and Their Decision Problems》、Sacks《On the Degrees Less Than 0′》、Lerman《A Framework for Priority Arguments》、Sacks《Higher Recursion Theory》。
+输入取自然数或等价的有效编码。先说明可统一调用的集合及归约，分别核算实际时间、带宽和未知编码。魔女可能把高阶响应看成最高权限；新的度至多使特定原问题可问。参考 Post《Recursively Enumerable Sets of Positive Integers and Their Decision Problems》、Sacks《On the Degrees Less Than 0′》、Lerman《A Framework for Priority Arguments》、Sacks《Higher Recursion Theory》。
 
 ## 1　图灵归约等问题
 
@@ -17,7 +17,7 @@
 | <a id="math-0024"></a>MATH-0024 | 图灵等价 | Turing equivalence | A 与 B 互相图灵可归约。 | 两种编码可互算仍有巨大时间差，紧急场景不能互换预算。 | [图灵归约](degrees.md#math-0021) · [资料](#source-1) |
 | <a id="math-0025"></a>MATH-0025 | 图灵度 | Turing degree / 计算阶（作品接口口径） | 集合按相互可归约形成的等价类。 | 一个界面可有多个物理实现，度只评价其能统一判定的问题。 | [图灵等价](degrees.md#math-0024) · [资料](#source-1) |
 | <a id="math-0026"></a>MATH-0026 | 图灵度偏序 | Turing degrees as a partial order | 归约在等价类上诱导的序，不要求任意两度可比。 | 某两种能力无法排列先后，不必在能力表里强分上下。 | [图灵度](degrees.md#math-0025) · [资料](#source-1) |
-| <a id="math-0027"></a>MATH-0027 | 不可比较图灵度 | Incomparable Turing degrees | 两者任何一方都不能计算另一方。 | 锈环拥有 A 的查询却不能代替指针回答任意 C 问题，反向也一样。 | [图灵度偏序](degrees.md#math-0026) · [资料](#source-1) |
+| <a id="math-0027"></a>MATH-0027 | 不可比较图灵度 | Incomparable Turing degrees | 两者任何一方都不能计算另一方。 | 持有一种神谕的主体不能代替持有另一种不可比神谕的主体回答问题，反向也一样（旧版 A、C 配对已退役）。 | [图灵度偏序](degrees.md#math-0026) · [资料](#source-1) |
 | <a id="math-0028"></a>MATH-0028 | 图灵度的并 | Join of Turing degrees | 由两集合有效直和的度给出，是两度的最小共同上界。 | 必须能在同一计算中访问两列；单在桌上放着两个载体不够。 | [有效直和](degrees.md#math-0040) · [资料](#source-1) |
 | <a id="math-0034"></a>MATH-0034 | 中间图灵度 | Intermediate Turing degree | 此处特指严格介于 0 与 0′ 之间的度；不能任选两个就拼成 0′。 | 原始 P 的度低于停机度，某些可问问题依然超出普通算法。 | [图灵度](degrees.md#math-0025) · [资料](#source-1) |
 | <a id="math-0035"></a>MATH-0035 | 图灵跳跃 | Turing jump | 把度 a 映到相对该度的停机问题的度 a′，严格更高。 | 从 a 到 a′ 需要新的相对停机信息；两套旧接口互改不提供它。 | [相对停机问题](degrees.md#math-0036) · [资料](#source-1) |

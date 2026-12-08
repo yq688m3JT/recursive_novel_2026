@@ -2,7 +2,7 @@
 
 **领域**　数学与逻辑。词条名称与定义长期保留，是否进入正文可选。下方各组给出词条共享的使用条件、可检验现象、角色解释及作者边界。表中“参照”是阅读或对照关系，演绎与归约另见[理论关系图](relations.md)。
 
-先说明语言、编码、推理规则和问题类。魔女可能把一次沉默称为不可判定；作者要分别检查信息缺失、时间耗尽、独立性与不存在统一算法。完备性的类比支撑核心方向，但无从替小说证明哲学归约。参考 Gödel《Über formal unentscheidbare Sätze…》、Tarski《The Concept of Truth in Formalized Languages》、Rice《Classes of Recursively Enumerable Sets and Their Decision Problems》。
+先说明语言、编码、推理规则和问题类。魔女可能把一次沉默称为不可判定；作者要分别检查信息缺失、时间耗尽、独立性与不存在统一算法。参考 Gödel《Über formal unentscheidbare Sätze…》、Tarski《The Concept of Truth in Formalized Languages》、Rice《Classes of Recursively Enumerable Sets and Their Decision Problems》。
 
 ## 1　形式系统等问题
 
@@ -20,7 +20,7 @@
 | <a id="math-0007"></a>MATH-0007 | 对象语言与元语言 | Object language and metalanguage | 被描述的语言与用于谈论其表达式或真值的语言。 | 她在后台谈术式是否有效，本地术式语言未必能谈自己的全部语义。 | [真理谓词](logic.md#math-0006) · [资料](#source-2) |
 | <a id="math-0008"></a>MATH-0008 | 形式证明 | Formal proof | 从公理按规则得到结论的有限推导。 | 逐步复核推导能查有没有用错规则，无法替当事者生成缺失经历。 | [形式系统](logic.md#math-0001) · [资料](#source-1) |
 | <a id="math-0009"></a>MATH-0009 | 构造性证明 | Constructive proof | 对存在性主张给出可构造对象或相应有效内容，逻辑体系须说明。 | 若主张存在能译出该标签的程序，需交出构造或有效见证而非只有口号。 | [构造性见证](logic.md#math-0010) · [资料](#source-3) |
-| <a id="math-0010"></a>MATH-0010 | 构造性见证 | Constructive witness | 满足指定性质的对象；单一事件只能见证声明过的存在断言。 | 导师之死可以见证一个选择和代价，不能见证所有人都会如此选择。 | [构造性证明](logic.md#math-0009) · [资料](#source-3) |
+| <a id="math-0010"></a>MATH-0010 | 构造性见证 | Constructive witness | 满足指定性质的对象；单一事件只能见证声明过的存在断言。 | 一次背刺可以见证一个选择和代价，不能见证所有人都会如此选择。 | [构造性证明](logic.md#math-0009) · [资料](#source-3) |
 | <a id="math-0014"></a>MATH-0014 | 哥德尔第一不完备定理 | First incompleteness theorem | 一致、可有效公理化且足以表达算术的理论不可能句法完备（采用 Rosser 加强）。 | 她未能证明某句话，得先问当前理论是否一致、有效且能表达足够算术。 | [一致性](logic.md#math-0003) · [资料](#source-1) |
 | <a id="math-0015"></a>MATH-0015 | 哥德尔第二不完备定理 | Second incompleteness theorem | 满足标准推导条件的足够强一致有效算术理论，不能证明其通常表达的自身一致性。 | 一次自检报告“未发现矛盾”，不能当作系统对自身一致性的通用证明。 | [哥德尔第一不完备定理](logic.md#math-0014) · [资料](#source-1) |
 | <a id="math-0016"></a>MATH-0016 | 塔斯基真理不可定义定理 | Tarski’s undefinability theorem | 标准算术的全部真句不能在同一算术语言内由一个算术谓词定义。 | 元语言可谈对象语言的真，不代表同一层内已有完整的算术真理谓词。 | [真理谓词](logic.md#math-0006) · [资料](#source-2) |

@@ -2,7 +2,7 @@
 
 **领域**　计算机科学。词条名称与定义长期保留，是否进入正文可选。下方各组给出词条共享的使用条件、可检验现象、角色解释及作者边界。表中“参照”是阅读或对照关系，演绎与归约另见[理论关系图](relations.md)。
 
-先指定输入编码、机器、规模与资源计量。锈环预测一个有界实例或魔女发现一段短生成程序，不是一般判定器或普适压缩器。与恶的认识仅是有限观察成本及表示损失的联系。参考 Cook《The Complexity of Theorem-Proving Procedures》、Radó《On Non-Computable Functions》、Kolmogorov《Three Approaches to the Quantitative Definition of Information》、Rissanen《Modeling by Shortest Data Description》。
+先指定输入编码、机器、规模与资源计量。白噪预测一个有界实例或魔女发现一段短生成程序，不是一般判定器或普适压缩器。与恶的认识仅是有限观察成本及表示损失的联系。参考 Cook《The Complexity of Theorem-Proving Procedures》、Radó《On Non-Computable Functions》、Kolmogorov《Three Approaches to the Quantitative Definition of Information》、Rissanen《Modeling by Shortest Data Description》。
 
 ## 1　时间复杂度等问题
 
@@ -11,7 +11,7 @@
 
 | 实体 | 中文名 | English / 别名 | 定义、成立范围与可用结论 | 现场用法或角色误判（PROPOSED） | 参照 |
 |---|---|---|---|---|---|
-| <a id="cs-0144"></a>CS-0144 | 时间复杂度 | Time complexity | 以输入规模衡量算法时间，须指明最坏、平均或其他口径。 | 锈环预报必须在门关闭前送到，渐近更快也可能赶不上小实例的期限。 | [渐近复杂度](complexity.md#cs-0146) · [资料](#source-1) |
+| <a id="cs-0144"></a>CS-0144 | 时间复杂度 | Time complexity | 以输入规模衡量算法时间，须指明最坏、平均或其他口径。 | 白噪预报必须在门关闭前送到，渐近更快也可能赶不上小实例的期限。 | [渐近复杂度](complexity.md#cs-0146) · [资料](#source-1) |
 | <a id="cs-0145"></a>CS-0145 | 空间复杂度 | Space complexity | 输入规模给定时所用工作存储的增长。 | 她有时间重算却放不下中间记录，改进内存与改进时间是两种方案。 | [渐近复杂度](complexity.md#cs-0146) · [资料](#source-1) |
 | <a id="cs-0146"></a>CS-0146 | 渐近复杂度 | Asymptotic complexity | 研究规模趋大时的增长规律，不直接给一次部署时长。 | 她以增长率挑算法，真实载体与常数仍要在现场核算。 | [时间复杂度](complexity.md#cs-0144) · [资料](#source-1) |
 | <a id="cs-0147"></a>CS-0147 | 多项式时间 | Polynomial time | 运行时间由输入长度的某个固定次数多项式界定。 | 多项式过程也可能耗尽当前预算，尤其在输入编码很长时。 | [时间复杂度](complexity.md#cs-0144) · [资料](#source-1) |
@@ -34,7 +34,7 @@
 | <a id="cs-0155"></a>CS-0155 | 柯尔莫哥洛夫复杂度 | Kolmogorov complexity | 固定通用描述机下输出对象的最短程序长度，一般不可计算。 | 她用很短一段程序重放整串输出，不能因此声称已经找到最短程序。 | [算法信息论](complexity.md#cs-0156) · [资料](#source-3) |
 | <a id="cs-0156"></a>CS-0156 | 算法信息论 | Algorithmic information theory | 以有效描述和程序长度研究单个对象的信息与随机性。 | 一个对象的最短描述与整批样本的分布熵回答不同问题。 | [柯尔莫哥洛夫复杂度](complexity.md#cs-0155) · [资料](#source-3) |
 | <a id="cs-0157"></a>CS-0157 | 最小描述长度 | Minimum description length; MDL | 比较模型编码加上模型下数据编码的总长，依赖编码族。 | 她选压缩总长最小的解释，改码本后模型排序可能改变。 | [柯尔莫哥洛夫复杂度](complexity.md#cs-0155) · [资料](#source-3) |
-| <a id="cs-0159"></a>CS-0159 | 伪随机数生成器 | Pseudorandom generator; PRNG | 以短种子扩展成较长序列；密码学版本须对限定区分器不可区分。 | 锈环的输出对某观察者像噪声；知道种子的人却可能重现它。 | [随机性与不可计算性之间的区别](complexity.md#cs-0160) · [资料](#source-4) |
+| <a id="cs-0159"></a>CS-0159 | 伪随机数生成器 | Pseudorandom generator; PRNG | 以短种子扩展成较长序列；密码学版本须对限定区分器不可区分。 | 白噪的输出对某观察者像噪声；知道种子的人却可能重现它。 | [随机性与不可计算性之间的区别](complexity.md#cs-0160) · [资料](#source-4) |
 | <a id="cs-0160"></a>CS-0160 | 随机性与不可计算性之间的区别 | Randomness versus uncomputability | 随机变量、有限样本与算法随机无限序列有不同定义；噪声不给出指定集合的正确答案。 | 抛掷一次测量产生不可预期的一位，不会按需给出停机集的一位。 | [可计算枚举集合](degrees.md#math-0029) · [资料](#source-3) |
 | <a id="cs-0162"></a>CS-0162 | KL 散度 | Kullback–Leibler divergence | 在 P 下取对数似然比 log(P/Q) 的期望，可无限大且不对称。 | 同一分布变动换个比较方向得到不同值；不能把散度直接当空间距离。 | [贝叶斯推断](decision.md#cs-0166) · [资料](#source-5) |
 | <a id="cs-0163"></a>CS-0163 | 最大熵原理 | Maximum entropy principle | 在满足已知约束的分布中选择熵最大者，所选约束决定结果。 | 她知道平均能量后取最大熵模型，漏掉真实约束仍会选错分布。 | [信息熵](physics.md#phys-0003) · [资料](#source-5) |

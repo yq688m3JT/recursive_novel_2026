@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|
 | <a id="phys-0026"></a>PHYS-0026 | 时空因果结构 | Causal structure of spacetime | 光锥与可达曲线决定哪些事件可能影响哪些事件。 | 观察者能否收到答复须先画可达路径，坐标表上的先后不足为凭。 | [广义相对论](spacetime.md#phys-0027) · [资料](#source-1) |
 | <a id="phys-0027"></a>PHYS-0027 | 广义相对论 | General relativity | 以动态时空几何描述引力，物质与曲率通过场方程关联。 | 某几何是场方程的解，尚须说明角色所处装置是否能实现它。 | [时空因果结构](spacetime.md#phys-0026) · [资料](#source-1) |
-| <a id="phys-0032"></a>PHYS-0032 | Kerr 黑洞 | Kerr black hole | 经典广义相对论的旋转真空黑洞解，不保证实际内视界稳定。 | 锈环造出快速旋转载体，不能由旋转参数单独宣布内视界可持续工作。 | [广义相对论](spacetime.md#phys-0027) · [资料](#source-1) |
+| <a id="phys-0032"></a>PHYS-0032 | Kerr 黑洞 | Kerr black hole | 经典广义相对论的旋转真空黑洞解，不保证实际内视界稳定。 | 幺正的双黑洞以 0.99c 自旋，不能由旋转参数单独宣布内视界可持续工作。 | [广义相对论](spacetime.md#phys-0027) · [资料](#source-1) |
 | <a id="phys-0033"></a>PHYS-0033 | Malament–Hogarth 时空 | Malament–Hogarth spacetime | 有事件的因果过去包含无限固有时类时曲线，而另一观察者可在有限固有时抵达该事件。 | 即使模型允许一个观察者收无限长计算的信号，仍须安排这一次接收的资源与稳定性。 | [时空因果结构](spacetime.md#phys-0026) · [资料](#source-1) |
 | <a id="phys-0034"></a>PHYS-0034 | 超任务 | Supertask | 设想完成无限步骤的过程；数学时空条件之外还要处理信号、能量、稳定性与可判读性。 | 在小说里给出一个有限接收时刻，不等于无限步计算已获现实工程证明。 | [Malament–Hogarth 时空](spacetime.md#phys-0033) · [资料](#source-1) |
 

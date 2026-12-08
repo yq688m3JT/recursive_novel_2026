@@ -15,10 +15,10 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / "INDEX.md"
 GROUPS = {
-    "PHIL": "哲学", "CS": "计算机科学", "MATH": "数学与逻辑", "PHYS": "物理与信息",
+    "CS": "计算机科学", "MATH": "数学与逻辑", "PHYS": "物理与信息",
     "LAW": "法则", "GEN": "物理世代", "W": "世界材料", "CH": "人物", "FAC": "组织",
 }
-THEORY = {"PHIL", "CS", "MATH", "PHYS"}
+THEORY = {"CS", "MATH", "PHYS"}
 IDENTIFIER = re.compile(
     r"(?<![a-zA-Z0-9-])(?:PHIL|CS|MATH|PHYS|LAW|W|CH|FAC)-\d+[a-z]?(?![a-zA-Z0-9])"
     r"|(?<![a-zA-Z0-9-])GEN-\d+T?(?![a-zA-Z0-9])"
@@ -103,41 +103,40 @@ def validate_links(path, content, anchors, errors):
 
 
 def validate_canon(docs, errors):
+    """v3：总纲为最高参考；只校验入口、作者原话同步与自检清单的基本完整。"""
     def contents(path):
         return docs.get(Path(path), "")
 
+    if not contents("00_meta/master_setting.md"):
+        errors.append("缺少 v3 总纲 00_meta/master_setting.md")
     rulings = contents("00_meta/canon_constraints.md")
-    if len(re.findall(r"^第[一二三四五六七八九十]+，", rulings, re.M)) != 20:
-        errors.append("最高作者裁定须保留二十项")
     quotes = [line for line in rulings.splitlines() if line.startswith("> ")]
-    if len(quotes) != 5:
-        errors.append("最高作者裁定须保留五段原话")
+    if len(quotes) != 3:
+        errors.append("效力说明须保留三段沿用的作者原话")
     else:
-        for quote, target in zip(quotes, ["03_characters/CH-01_witch.md"] * 3 +
-                                 ["01_laws/absolute_evil.md", "00_meta/style_guide.md"]):
+        for quote, target in zip(quotes, ["03_characters/CH-01_witch.md"] * 2 + ["00_meta/style_guide.md"]):
             if quote not in contents(target).splitlines():
-                errors.append(f"{target} 与最高裁定的作者引文不同步")
+                errors.append(f"{target} 与效力说明的作者引文不同步")
 
     required = {
-        "01_laws/absolute_evil.md": ("归约", "恢复", "时域", "承诺"),
-        "01_laws/asymmetry.md": ("规范形式", "序列", "认识域", "形式体系", "OPEN"),
-        "03_characters/CH-08_unitary.md": ("融合后的主角", "继续融合", "残余盲点"),
-        "01_laws/prophecy.md": ("沉默", "实际所指", "上游", "OPEN"),
-        "05_narrative/workflow.md": ("角色目的", "误信", "读者", "绝对邪恶"),
+        "00_meta/canon_constraints.md": ("总纲", "参考", "白噪"),
+        "03_characters/CH-08_unitary.md": ("白噪", "天圆地方"),
+        "01_laws/prophecy.md": ("沉默", "实际所指", "建模", "OPEN"),
+        "05_narrative/workflow.md": ("角色目的", "误信", "读者"),
     }
     for target, terms in required.items():
         for term in terms:
             if term not in contents(target):
-                errors.append(f"{target} 缺少核心约束，请复核：{term}")
-    writing_paths = set(required) | {
-        "00_meta/canon_constraints.md", "03_characters/CH-01_witch.md", "03_characters/states.md",
-        "01_laws/compiler.md", "00_meta/style_guide.md", "05_narrative/info_permissions.md",
-        "00_meta/science_basis.md",
+                errors.append(f"{target} 缺少核心内容，请复核：{term}")
+    reading_paths = {
+        "00_meta/master_setting.md", "00_meta/canon_constraints.md", "03_characters/CH-01_witch.md",
+        "03_characters/states.md", "01_laws/compiler.md", "01_laws/prophecy.md", "00_meta/style_guide.md",
+        "05_narrative/info_permissions.md", "05_narrative/workflow.md", "00_meta/science_basis.md",
     }
     for entrypoint in ["README.md", "AGENTS.md"]:
         linked = set(LINK.findall(contents(entrypoint)))
-        for missing in sorted(writing_paths - {"03_characters/CH-08_unitary.md"} - linked):
-            errors.append(f"{entrypoint} 必读清单缺少 {missing}")
+        for missing in sorted(reading_paths - linked):
+            errors.append(f"{entrypoint} 阅读清单缺少 {missing}")
     if contents("05_narrative/workflow.md").count("- [ ]") < 18:
         errors.append("正文自检项目不全")
 
@@ -177,7 +176,7 @@ def validate_relations(docs, entries, errors):
         seen.add(kind)
         if kind == "定义前置":
             prerequisites[ends[1]].add(ends[0])
-    for missing in sorted({"定义前置", "跨学科联系", "角色误比", "小说公设", "候选归约"} - seen):
+    for missing in sorted({"定义前置", "跨学科联系", "角色误比", "小说公设"} - seen):
         errors.append(f"{path} 缺少关系类型：{missing}")
     try:
         tuple(TopologicalSorter(prerequisites).static_order())
@@ -190,8 +189,8 @@ def render(entries):
         "# 《指针魔女的预言魔法》索引", "",
         "由 `python 00_meta/build_index.py` 生成。条目链接直达定义。"
         "查旧弧、旧揭示节点或废弃铁律，从[迁移报告](00_meta/migration.md)进入历史索引。", "",
-        "[作者裁定](00_meta/canon_constraints.md) · [绝对邪恶](01_laws/absolute_evil.md) · "
-        "[正义与邪恶](01_laws/asymmetry.md) · [人物状态](03_characters/states.md) · "
+        "[v3 总纲](00_meta/master_setting.md) · [效力说明](00_meta/canon_constraints.md) · "
+        "[人物状态](03_characters/states.md) · "
         "[有类型的理论关系图](06_theory/relations.md) · [维护约定](00_meta/conventions.md)", "",
     ]
     for prefix, title in GROUPS.items():
@@ -230,8 +229,9 @@ def build(check):
                 names[entry.name] = entry.id
     for path, content in docs.items():
         validate_links(path, content, anchors, errors)
-        for key in sorted(set(IDENTIFIER.findall(content)) - entries.keys()):
-            errors.append(f"{path} 引用未定义：{key}")
+        if path.as_posix() != "00_meta/migration.md":
+            for key in sorted(set(IDENTIFIER.findall(content)) - entries.keys()):
+                errors.append(f"{path} 引用未定义：{key}")
         if path.as_posix() != "00_meta/migration.md" and HISTORICAL.search(content):
             errors.append(f"{path} 正文入口引用了已退役的第一版编号")
     validate_canon(docs, errors)
