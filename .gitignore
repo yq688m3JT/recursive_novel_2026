@@ -6,4 +6,9 @@ Thumbs.db
 .claude/settings.local.json
 .development/
 workflows/
-chapters/
+chapters/_*/
+chapters/off/
+chapters/low/
+chapters/high/
+chapters/xhigh/
+chapters/hybrid/
