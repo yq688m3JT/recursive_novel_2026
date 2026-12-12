@@ -400,7 +400,7 @@
 | PHYS-0034 | [超任务](06_theory/spacetime.md#phys-0034) | Supertask |
 | PHYS-0035 | [霍金辐射](06_theory/spacetime.md#phys-0035) | Hawking radiation |
 
-## 法则（15）
+## 法则（16）
 
 | ID | 名称 |
 |---|---|
@@ -419,6 +419,7 @@
 | LAW-13 | [（退役）绝对邪恶与 MDP](01_laws/register.md#law-13) |
 | LAW-14 | [幺正的超计算](01_laws/register.md#law-14) |
 | LAW-15 | [预言魔法](01_laws/register.md#law-15) |
+| LAW-16 | [黑箱魔法](01_laws/register.md#law-16) |
 
 ## 物理世代（6）
 
