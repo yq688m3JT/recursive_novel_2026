@@ -103,24 +103,18 @@ def validate_links(path, content, anchors, errors):
 
 
 def validate_canon(docs, errors):
-    """v3：总纲为最高参考；只校验入口、作者原话同步与自检清单的基本完整。"""
+    """v3：总纲为最高参考；校验入口、核心设定与自检清单的基本完整。"""
     def contents(path):
         return docs.get(Path(path), "")
 
     if not contents("00_meta/master_setting.md"):
         errors.append("缺少 v3 总纲 00_meta/master_setting.md")
-    rulings = contents("00_meta/canon_constraints.md")
-    quotes = [line for line in rulings.splitlines() if line.startswith("> ")]
-    if len(quotes) != 3:
-        errors.append("效力说明须保留三段沿用的作者原话")
-    else:
-        for quote, target in zip(quotes, ["03_characters/CH-01_witch.md"] * 2 + ["00_meta/style_guide.md"]):
-            if quote not in contents(target).splitlines():
-                errors.append(f"{target} 与效力说明的作者引文不同步")
 
     required = {
-        "00_meta/canon_constraints.md": ("总纲", "参考", "白噪"),
-        "03_characters/CH-08_unitary.md": ("白噪", "天圆地方"),
+        "00_meta/canon_constraints.md": ("总纲", "参考", "白噪", "物候"),
+        "00_meta/style_guide.md": ("物候", "闲暇"),
+        "03_characters/CH-01_witch.md": ("顽童", "表象"),
+        "03_characters/CH-08_unitary.md": ("白噪", "天圆地方", "冬至"),
         "01_laws/prophecy.md": ("沉默", "实际所指", "建模", "OPEN"),
         "05_narrative/workflow.md": ("角色目的", "误信", "读者"),
     }
